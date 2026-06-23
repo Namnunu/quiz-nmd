@@ -633,8 +633,9 @@ initQuiz();
   <div style="font-size:12px;color:#9ca3af;margin-bottom:10px">Chỉ quản trị viên mới được truy cập</div>
 
   <div class="admin-tabs">
-    <button class="admin-tab active" onclick="switchTab('devices')">📱 Thiết bị đăng nhập</button>
-    <button class="admin-tab" onclick="switchTab('password')">🔑 Đổi mật khẩu</button>
+    <button class="admin-tab active" onclick="switchTab('devices')">📱 Thiết bị</button>
+    <button class="admin-tab" onclick="switchTab('answers')">✏️ Đáp án</button>
+    <button class="admin-tab" onclick="switchTab('password')">🔑 Mật khẩu</button>
   </div>
 
   <!-- TAB: DEVICES -->
@@ -646,6 +647,17 @@ initQuiz();
     </div>
     <div class="device-list" id="deviceList"></div>
     <div id="devMsg" class="admin-msg"></div>
+  </div>
+
+  <!-- TAB: ANSWERS -->
+  <div class="admin-section" id="tab-answers">
+    <div style="font-size:13px;color:#6b7280;margin-bottom:10px">Tìm câu hỏi theo ID hoặc từ khóa để chỉnh sửa đáp án đúng.</div>
+    <div style="display:flex;gap:8px;margin-bottom:10px">
+      <input class="admin-input" id="ansSearch" type="text" placeholder="Nhập ID câu (vd: 5) hoặc từ khóa…" style="margin-bottom:0;flex:1" oninput="filterAnswerList()">
+      <button class="admin-btn secondary" onclick="filterAnswerList()" style="width:auto;padding:10px 14px;font-size:13px">🔍</button>
+    </div>
+    <div id="answerList" style="max-height:360px;overflow-y:auto;display:flex;flex-direction:column;gap:8px"></div>
+    <div id="ansMsg" class="admin-msg"></div>
   </div>
 
   <!-- TAB: PASSWORD -->
@@ -768,6 +780,7 @@ function startHeartbeat(){
 // ── Expose cho HTML inline handlers ─────────────────
 window.onLoginSuccess = function(){
   registerDevice().then(startHeartbeat);
+  applyCustomAnswers();
 };
 
 // ── Admin UI ─────────────────────────────────────────
@@ -785,9 +798,10 @@ window.closeAdmin = function(){
 
 window.switchTab = function(t){
   document.querySelectorAll('.admin-tab').forEach((b,i) =>
-    b.classList.toggle('active', ['devices','password'][i] === t));
+    b.classList.toggle('active', ['devices','answers','password'][i] === t));
   document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
   document.getElementById('tab-' + t).classList.add('active');
+  if(t === 'answers') initAnswerEditor();
 };
 
 // Lắng nghe realtime — tự cập nhật khi có thay đổi
@@ -929,12 +943,123 @@ function showDevMsg(msg, ok){
   setTimeout(() => el.className = 'admin-msg', 3000);
 }
 
+// ── Answer Editor ───────────────────────────────────
+// customAnswers: {questionId: newAnsIndex} — lưu trên Firebase
+function answersRef() { return ref(db, `${APP_KEY}/customAnswers`); }
+
+let _customAnswers = {}; // local cache
+
+async function loadCustomAnswers(){
+  const snap = await get(answersRef());
+  _customAnswers = snap.exists() ? snap.val() : {};
+}
+
+window.initAnswerEditor = async function(){
+  await loadCustomAnswers();
+  renderAnswerList(ALL_QUESTIONS);
+};
+
+window.filterAnswerList = function(){
+  const kw = (document.getElementById('ansSearch').value || '').toLowerCase().trim();
+  let filtered = ALL_QUESTIONS;
+  if(kw){
+    filtered = ALL_QUESTIONS.filter(q =>
+      String(q.id) === kw ||
+      q.q.toLowerCase().includes(kw) ||
+      q.ch.toLowerCase().includes(kw)
+    );
+  }
+  renderAnswerList(filtered);
+};
+
+function renderAnswerList(questions){
+  const list = document.getElementById('answerList');
+  if(!list) return;
+  if(questions.length === 0){
+    list.innerHTML = '<div style="text-align:center;padding:20px;color:#9ca3af;font-size:13px">Không tìm thấy câu hỏi</div>';
+    return;
+  }
+  list.innerHTML = questions.map(q => {
+    const currentAns = (_customAnswers[q.id] !== undefined) ? _customAnswers[q.id] : q.ans;
+    const isModified = _customAnswers[q.id] !== undefined && _customAnswers[q.id] !== q.ans;
+    const opts = q.opts.map((opt, i) => {
+      const lbl = ['A','B','C','D'][i];
+      const isCurrent = (i === currentAns);
+      return `<label style="display:flex;align-items:flex-start;gap:8px;padding:7px 10px;border-radius:7px;cursor:pointer;border:1px solid ${isCurrent ? '#1D9E75' : '#e5e7eb'};background:${isCurrent ? '#f0fdf7' : '#fff'};margin-bottom:4px;font-size:13px">
+        <input type="radio" name="ans_${q.id}" value="${i}" ${isCurrent?'checked':''} onchange="setAnswer(${q.id},${i})" style="margin-top:2px;accent-color:#1D9E75">
+        <span><strong style="color:${isCurrent?'#085041':'#374151'}">${lbl}.</strong> ${opt}</span>
+      </label>`;
+    }).join('');
+    return `<div style="background:#f9fafb;border:1px solid ${isModified?'#f59e0b':'#e5e7eb'};border-radius:10px;padding:12px">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <div style="font-size:12px;color:#6b7280;font-weight:600">Câu ${q.id} • ${q.ch}${isModified?' <span style="color:#f59e0b;font-size:11px">✎ Đã sửa</span>':''}</div>
+        ${isModified ? `<button onclick="resetAnswer(${q.id})" style="border:none;background:#FEF3C7;color:#92400E;border-radius:5px;font-size:11px;padding:3px 8px;cursor:pointer;font-weight:600">↩ Khôi phục gốc</button>` : ''}
+      </div>
+      <div style="font-size:13px;font-weight:500;color:#111827;margin-bottom:8px;line-height:1.5">${q.q}</div>
+      ${opts}
+    </div>`;
+  }).join('');
+}
+
+window.setAnswer = async function(qId, newAns){
+  const q = ALL_QUESTIONS.find(x => x.id === qId);
+  if(!q) return;
+  _customAnswers[qId] = newAns;
+  // Ghi lên Firebase
+  await set(ref(db, `${APP_KEY}/customAnswers/${qId}`), newAns);
+  // Cập nhật runtime ngay lập tức
+  q.ans = newAns;
+  // Re-render
+  filterAnswerList();
+  showAnsMsg('✅ Đã cập nhật đáp án câu ' + qId + ' → ' + ['A','B','C','D'][newAns], true);
+};
+
+window.resetAnswer = async function(qId){
+  const q = ALL_QUESTIONS.find(x => x.id === qId);
+  if(!q) return;
+  // Lấy đáp án gốc từ bản sao backup
+  const originalAns = _originalAnswers[qId];
+  if(originalAns === undefined) return;
+  delete _customAnswers[qId];
+  await remove(ref(db, `${APP_KEY}/customAnswers/${qId}`));
+  q.ans = originalAns;
+  filterAnswerList();
+  showAnsMsg('↩ Đã khôi phục đáp án gốc câu ' + qId, true);
+};
+
+function showAnsMsg(msg, ok){
+  const el = document.getElementById('ansMsg');
+  if(!el) return;
+  el.className = 'admin-msg ' + (ok ? 'ok' : 'err');
+  el.innerText = msg;
+  setTimeout(() => { el.className = 'admin-msg'; }, 3000);
+}
+
+// Backup đáp án gốc khi khởi động
+const _originalAnswers = {};
+ALL_QUESTIONS.forEach(q => { _originalAnswers[q.id] = q.ans; });
+
+// Áp dụng đáp án tùy chỉnh từ Firebase khi trang load
+async function applyCustomAnswers(){
+  try {
+    const snap = await get(answersRef());
+    if(snap.exists()){
+      const customs = snap.val();
+      Object.entries(customs).forEach(([idStr, ans]) => {
+        const q = ALL_QUESTIONS.find(x => x.id === Number(idStr));
+        if(q) q.ans = ans;
+      });
+    }
+  } catch(e){}
+}
+
 // ── Khởi động khi load trang ─────────────────────────
 window.addEventListener('load', () => {
   if(localStorage.getItem('quiz_logged_in') === '1'){
     const el = document.getElementById('loginOverlay');
     if(el) el.style.display = 'none';
     registerDevice().then(startHeartbeat);
+    applyCustomAnswers();
   }
 });
 
