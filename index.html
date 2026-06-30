@@ -103,119 +103,119 @@ body { font-family: var(--font-sans); }
 
 <script>
 const ALL_QUESTIONS = [
-  {id:1,ch:"Chương 1",q:"Nếu đường ô tô luôn luôn ổn định toàn khối khi?",opts:["Cường độ nền đường không được thay đổi theo thời gian, theo khí hậu, theo thời tiết, một cách bất lợi","Do độ bền khi chịu cắt trượt và không bị biến dạng quá nhiều dưới tác dụng của áp lực xe","Kích thước hình học và hình dạng của nền đường không bị phá hoại hoặc biến dạng trong mọi hoàn cảnh","Cả A, B và C đều đúng"],ans:3},
-  {id:2,ch:"Chương 1",q:"Biện pháp xử lý khi đắp nền đường trên sườn dốc 30% là?",opts:["Đánh bậc (Đánh cấp)","Dãy cỏ","Làm tường chắn","Cả A, B và C đều đúng"],ans:3},
-  {id:3,ch:"Chương 1",q:"Chế độ thủy nhiệt của nền đường loại nào là ổn định nhất?",opts:["Nền đường đào hoàn toàn","Nền đường đắp hoàn toàn","Nền đường đào chữ L","Nền đường nửa đào nửa đắp"],ans:1},
-  {id:4,ch:"Chương 1",q:"Các biện pháp cải thiện chế độ thủy nhiệt của nền đường?",opts:["Đầm nền chặt đất nền đường","Biện pháp đắp cao nền đường","Biện pháp thoát nước và ngăn chặn các nguồn ẩm","Cả A, B và C đều đúng"],ans:3},
-  {id:5,ch:"Chương 1",q:"Khi xây dựng nền đường trên sườn dốc, biện pháp đánh cấp được sử dụng để xử lý trong trường hợp độ dốc sườn dốc là?",opts:["≤ 20%","20% - 50%","> 50%","Cả A, B và C đều sai"],ans:1},
-  {id:6,ch:"Chương 1",q:"Đoạn nền đắp chịu tác dụng của nước chảy và sóng vỗ cần chọn hình thức gia cố taluy nào?",opts:["Trồng cỏ hoặc cây bụi","Bê tông đất sét","Đầm chặt mái taluy","Xây đá hộc hoặc lát các tấm đan bê tông"],ans:3},
-  {id:7,ch:"Chương 1",q:"Đối với đường cấp I, cấp II phải đảm bảo sức chịu tải CBR của 30cm trên cùng trong khu vực tác dụng của nền đường đạt tối thiểu bằng bao nhiêu?",opts:["8","6","5","4"],ans:0},
-  {id:8,ch:"Chương 1",q:"Nền đường phải luôn đảm bảo ổn định về mặt cường độ, nghĩa là?",opts:["Cường độ của nền đường không được thay đổi theo thời gian","Cường độ của nền đường thay đổi theo thời gian, theo điều kiện khí hậu thời tiết một cách bất lợi","Cường độ của nền đường không được thay đổi theo thời gian, theo điều kiện khí hậu, thời tiết một cách bất lợi","Cường độ của nền đường thay đổi theo thời gian, theo điều kiện khí hậu, thời tiết một cách thuận lợi"],ans:2},
-  {id:9,ch:"Chương 1",q:"Xác định chiều sâu hoạt động của đất nền đường, thông thường giả thiết n = 5–10 và với các tải trọng bánh xe thông thường sẽ tính được Za =?",opts:["< 0,5m","0,9 – 1,5m","0,5 – 0,8m","> 1,5m"],ans:1},
-  {id:10,ch:"Chương 1",q:"Tác dụng của nền đường là?",opts:["Khắc phục địa hình thiên nhiên nhằm tạo dải đất đủ rộng dọc theo tuyến đường","Làm cơ sở cho áo đường: lớp phía trên cùng với áo đường chịu tác dụng của tải trọng xe cộ","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
-  {id:11,ch:"Chương 1",q:"Độ dốc mái taluy nền đào thông dụng là bao nhiêu?",opts:["1:1,5","1:1","1,5:1","1:2"],ans:0},
-  {id:12,ch:"Chương 1",q:"Khi chọn độ dốc mái taluy nền đường đào dựa trên cơ sở nào?",opts:["Chiều sâu nền đào","Loại vật liệu đắp","Địa chất dưới chân nền đắp","Cả A, B và C đều đúng"],ans:0},
-  {id:13,ch:"Chương 1",q:"Cao độ thiết kế mép mặt đường ở những đoạn ven sông, cống phải cao hơn mức nước ngập theo tần suất tính toán tối thiểu là?",opts:["0,3m","0,5m","0,4m","A, B, C sai"],ans:1},
-  {id:14,ch:"Chương 1",q:"Khi xây dựng nền đường trên sườn dốc, trường hợp nào phải thiết kế công trình chống đỡ (tường chắn)?",opts:["> 20%","20 – 50%","> 50%","> 40%"],ans:2},
-  {id:15,ch:"Chương 1",q:"Thiết kế áo đường mềm cấp V–VI, tổng chiều dày < 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:3},
-  {id:16,ch:"Chương 1",q:"Trường hợp nào cần kiểm toán ổn định mái dốc taluy nền đường đắp trên đất thông thường?",opts:["Chiều cao taluy < 6m","Chiều cao taluy > 6m","Chiều cao taluy > 6 – 8m","Chiều cao taluy > 12m"],ans:1},
-  {id:17,ch:"Chương 1",q:"Thiết kế áo đường mềm cấp I–IV, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:0},
-  {id:18,ch:"Chương 1",q:"Đánh giá sự ổn định của nền đường đắp trên sườn dốc theo sơ đồ nào?",opts:["Mặt trượt phẳng","Mặt trượt gãy khúc","Mặt trượt quay","Cả A, B và C đều sai"],ans:0},
-  {id:19,ch:"Chương 1",q:"Thiết kế áo đường mềm cấp V–VI, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:3},
-  {id:20,ch:"Chương 1",q:"Khi chọn độ dốc mái taluy nền đường đào dựa trên cơ sở nào? (câu 22)",opts:["Chiều sâu nền đào","Thế nằm của đất đá","Địa chất tại nền đào","Cả A, B và C"],ans:3},
-  {id:21,ch:"Chương 1",q:"Bê tông xi măng làm mặt đường theo TCCS39:2022/TCĐBVN có cường độ chịu nén tối thiểu là?",opts:["30 MPa","25 MPa","20 MPa","15 MPa"],ans:0},
-  {id:22,ch:"Chương 1",q:"Lớp móng trong kết cấu áo đường bê tông xi măng nhằm mục đích?",opts:["Giảm áp lực tải trọng ô tô xuống nền đất, hạn chế nước ngấm qua khe","Giảm tích lũy biến dạng ở góc và cạnh tấm, đảm bảo độ bằng phẳng","Đảm bảo ô tô, xe máy đi lại trong thời gian thi công","Cả A, B và C đều đúng"],ans:3},
-  {id:23,ch:"Chương 1",q:"Áo đường cứng là?",opts:["Kết cấu có lớp móng bằng đá dăm gia cố xi măng","Kết cấu có lớp móng bằng đá dăm gia cố nhựa","Kết cấu có lớp mặt hoặc lớp móng bằng bê tông xi măng","Kết cấu có lớp mặt hoặc lớp móng bằng bê tông nhựa"],ans:2},
-  {id:24,ch:"Chương 1",q:"Khoảng cách giữa các khe dọc trong mặt đường BTXM thường là?",opts:["> 5m","Không vượt quá 4,5m và thường bằng bề rộng một làn xe","= 5m","Cả A, B và C đều sai"],ans:1},
-  {id:25,ch:"Chương 1",q:"Mục đích của việc bố trí các khe co, dãn là?",opts:["Tạo điều kiện thuận lợi cho nước thấm qua tấm BTXM","Tăng khả năng an toàn cho phương tiện vận hành","Giảm ứng suất nhiệt trong tấm khi nhiệt độ thay đổi","Tăng khả năng chịu kéo khi uốn của tấm BTXM"],ans:2},
-  {id:26,ch:"Chương 1",q:"Chiều rộng lớp móng trên phải rộng hơn chiều rộng phần xe chạy mỗi bên bao nhiêu nếu dùng công nghệ ván khuôn trượt?",opts:["30cm","45cm","50cm","55cm"],ans:1},
-  {id:27,ch:"Chương 1",q:"Lớp ngăn cách trong kết cấu áo đường BTXM KHÔNG nhằm mục đích nào?",opts:["Giảm ma sát giữa đáy tấm BTXM và lớp móng bên dưới","Tăng ma sát giữa đáy tấm BTXM và lớp móng bên dưới","Ngăn không cho nước từ các khe nối thấm xuống bên dưới","Giữ nước cho quá trình hydrat hóa của BTXM"],ans:1},
-  {id:28,ch:"Chương 1",q:"Cốt thép trong khe nối giữa các tấm BTXM nhằm mục đích?",opts:["Truyền lực giữa các tấm BTXM liền kề","Cải thiện khả năng chống nứt của tấm BTXM","Tăng cường độ của tấm BTXM","Hạn chế phá hoại tại góc tấm"],ans:0},
-  {id:29,ch:"Chương 1",q:"Chiều rộng lớp móng trên phải rộng hơn mỗi bên bao nhiêu nếu dùng công nghệ thi công đơn giản?",opts:["30cm","45cm","50cm","65cm"],ans:3},
-  {id:30,ch:"Chương 1",q:"Mục đích của các khe co là?",opts:["Tạo điều kiện cho nước thấm qua tấm BTXM","Tăng khả năng an toàn cho phương tiện","Tạo không gian để tấm BTXM dịch chuyển khi thể tích thay đổi do nhiệt độ giảm","Xác định trước vị trí các khe nứt có thể xảy ra khi tấm BTXM co lại"],ans:3},
-  {id:31,ch:"Chương 1",q:"Mục đích của các khe giãn là?",opts:["Tạo không gian cho sự gia tăng thể tích của tấm BTXM khi nhiệt độ tăng lên","Hạn chế khối lượng bê tông tươi cần sản xuất cho mỗi mẻ","Giảm vận tốc, tăng độ an toàn khi vận hành phương tiện","Tăng khả năng chịu kéo khi uốn của tấm BTXM"],ans:0},
-  {id:32,ch:"Chương 1",q:"Theo TCCS39:2022/TCĐBVN chiều dài của tấm BTXM là?",opts:["5–6m","4–5m","6–7m","7–8m"],ans:0},
-  {id:33,ch:"Chương 1",q:"Theo TCCS39:2022/TCĐBVN, bê tông xi măng làm mặt đường có cường độ chịu kéo uốn tối thiểu là?",opts:["5 MPa","4 MPa","6 MPa","3 MPa"],ans:0},
-  {id:34,ch:"Chương 1",q:"Theo TCCS39:2022/TCĐBVN tỉ số chiều dài/chiều rộng tấm không nên vượt quá?",opts:["1,25 lần","1,35 lần","1,45 lần","1,55 lần"],ans:0},
-  {id:35,ch:"Chương 1",q:"Theo TCCS39:2022/TCĐBVN, phải bố trí lớp móng dưới khi quy mô giao thông thiết kế thuộc?",opts:["Cấp nặng","Cấp trung bình","Cấp nhẹ","Cả A, B và C đều đúng"],ans:3},
-  {id:36,ch:"Chương 1",q:"Kiểm tra ứng suất kéo uốn của tấm BTXM khi tải trọng bánh xe đặt ở đâu?",opts:["Đặt giữa tấm","Đặt ở góc tấm","Đặt ở giữa cạnh dọc tấm","Phải kiểm tra cả 3 vị trí"],ans:3},
-  {id:37,ch:"Chương 2",q:"Khi tính lún nền đường đắp trên đất yếu cần tính?",opts:["Độ lún tức thời, từ biến","Lún cố kết","Độ lún theo thời gian","Cả A, B và C đều đúng"],ans:3},
-  {id:38,ch:"Chương 2",q:"Thế nào là lún cố kết?",opts:["Lún do nước trong lỗ rỗng thoát ra và đất yếu bị nén chặt","Lún do biến dạng ngang không thoát nước","Cả A và B đều đúng","Cả A và B đều sai"],ans:0},
-  {id:39,ch:"Chương 2",q:"Khi xử lý nền đắp trên lớp đất yếu có chiều dài lớn, cường độ yêu cầu cao, biện pháp nào tốt nhất?",opts:["Đào bỏ một phần lớp đất yếu và làm bệ phản áp","Dùng vật liệu nhẹ để đắp","Dùng vải địa kỹ thuật bất thấm","Dùng cọc cát"],ans:3},
-  {id:40,ch:"Chương 2",q:"Trường hợp nào phải dùng tầng đệm cát khi đắp nền đường trên đất yếu?",opts:["Đắp trực tiếp trên đất yếu","Đào một phần hay toàn bộ tầng đất yếu","Sử dụng giếng cát hay bấc thấm","Tất cả 3 trường hợp trên"],ans:3},
-  {id:41,ch:"Chương 2",q:"Khi tính toán độ lún tổng cộng của nền đường đắp trên đất yếu, tải trọng gây lún phải xét đến?",opts:["Chỉ tải trọng nền đắp thiết kế, không xét đắp gia tải và xe cộ","Gồm tải trọng nền đắp, phần đắp phản áp và tải trọng xe cộ","Gồm phần đắp gia tải trước, không xét xe cộ","Cả A, B và C đều sai"],ans:3},
-  {id:42,ch:"Chương 2",q:"Khi tính toán ổn định nền đường đắp trên đất yếu thì tải trọng xe?",opts:["Không xét đến","Đổi thành lực tập trung","Quy đổi thành lớp đất đắp tương đương","Cả A, B và C đều sai"],ans:2},
-  {id:43,ch:"Chương 2",q:"Lún tức thời do?",opts:["Biến dạng ngang không thoát nước, xét đến khả năng nở hông của đất yếu","Nước trong lỗ rỗng thoát ra","Tải trọng xe tác dụng","Tải trọng xe trùng phục"],ans:0},
-  {id:44,ch:"Chương 2",q:"Khi phân mảnh mặt trượt tròn khoét xuống vùng đất yếu, hệ số ổn định nhỏ nhất Kmin là?",opts:["1,20","1,30","1,40","1,50"],ans:1},
-  {id:45,ch:"Chương 2",q:"Độ lún cố kết cho phép còn lại trong 1 năm sau thi công với đường cao tốc, Vlk ≥ 80 km/h, tầng mặt cấp cao A1, đoạn nền đắp thông thường?",opts:["≤ 10cm","≤ 20cm","≤ 30cm","≤ 40cm"],ans:0},
-  {id:46,ch:"Chương 2",q:"Độ lún cố kết cho phép còn lại trong 1 năm sau thi công với đường Vlk ≤ 60 km/h, tầng mặt cấp cao A1, đoạn nền đắp thông thường?",opts:["≤ 10cm","≤ 20cm","≤ 30cm","≤ 40cm"],ans:1},
-  {id:47,ch:"Chương 2",q:"Ưu điểm của bệ phản áp là?",opts:["Tăng độ ổn định và cho phép đắp nền đường với chiều cao lớn hơn","Phòng lũ, chống sóng, chống thấm nước","Làm tăng độ lún nền đường","Cả A và B"],ans:0},
-  {id:48,ch:"Chương 2",q:"Vải địa kỹ thuật tăng cường sẽ?",opts:["Cải thiện cường độ chống trượt sâu","Chống được sự lún trồi","Giảm độ lún","Tăng nhanh quá trình cố kết"],ans:0},
-  {id:49,ch:"Chương 3",q:"Trong các tiết diện rãnh, loại nào có khả năng thoát nước tốt nhất?",opts:["Hình thang","Hình tam giác","Hình chữ nhật","Hình bán nguyệt"],ans:3},
-  {id:50,ch:"Chương 3",q:"Kiểm tra khả năng thoát nước của rãnh tại vị trí nào?",opts:["Đầu rãnh","Giữa rãnh","Cuối rãnh","Không cần kiểm tra"],ans:2},
-  {id:51,ch:"Chương 3",q:"Trong điều kiện thông thường, độ dốc tối thiểu của rãnh là?",opts:["0,3%","0,4%","0,5%","Bằng độ dốc trắc dọc"],ans:0},
-  {id:52,ch:"Chương 3",q:"Cao độ mặt đường tại vị trí cống tròn phải cao hơn đỉnh cống tối thiểu là?",opts:["0,5m","Bằng chiều dày kết cấu áo đường","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
-  {id:53,ch:"Chương 3",q:"Khi thiết kế công trình thoát nước ngang đường, thường sử dụng cống tròn do?",opts:["Giá rẻ, dễ cơ giới hóa trong thi công","Khả năng chịu lực tốt trong mọi trường hợp","Thoát nước tốt","Cả A và C đều đúng"],ans:0},
-  {id:54,ch:"Chương 3",q:"Cao độ mép rãnh phải lớn hơn mực nước chảy trong rãnh tối thiểu là?",opts:["5cm","15cm","25cm","35cm"],ans:1},
-  {id:55,ch:"Chương 3",q:"Đối với đường có rãnh dọc hình thang định hình, tối đa bao nhiêu mét phải bố trí 1 cống cấu tạo thoát nước ngang?",opts:["400m","500m","600m","700m"],ans:1},
-  {id:56,ch:"Chương 3",q:"Các chế độ làm việc của cống?",opts:["Có áp và bán áp","Không áp, có áp và cao áp","Không áp, bán áp và cao áp","Không áp, bán áp và có áp"],ans:3},
-  {id:57,ch:"Chương 3",q:"Rãnh tiết diện hình tam giác thường dùng ở những nơi?",opts:["Có điều kiện thoát nước không tốt, địa chất dễ đào","Có địa chất đảm bảo nước thấm nhanh xuống phía dưới","Có điều kiện thoát nước tốt, địa chất cứng, thi công bằng máy đào rãnh hình tam giác","Cả A, B và C đều sai"],ans:2},
-  {id:58,ch:"Chương 3",q:"Bố trí rãnh đỉnh khi?",opts:["Rãnh dọc bị hỏng","Lưu lượng nước từ lưu vực đổ về đường lớn, rãnh dọc không thoát hết","Cả A và B đều đúng","Cả A và B đều sai"],ans:1},
-  {id:59,ch:"Chương 3",q:"Tác dụng của rãnh ngầm là?",opts:["Mao dẫn nước ngầm","Làm cho mức nước ngầm đứng yên","Hạ thấp mức nước ngầm","Thoát nước từ nền đường thấm xuống"],ans:2},
-  {id:60,ch:"Chương 3",q:"Nên chọn khẩu độ cống không nhỏ hơn bao nhiêu để tiện cho việc sửa chữa?",opts:["Không nhỏ hơn 1m","Không nhỏ hơn 0,5m","Nhỏ hơn 1m","Nhỏ hơn 0,5m"],ans:0},
-  {id:61,ch:"Chương 3",q:"Cao độ thiết kế nền đường ở các đoạn ven sông, cống có áp và vùng ngập nước thường xuyên phải cao hơn mực nước tính toán tối thiểu là?",opts:["0,3m","0,4m","0,5m","1,0m"],ans:2},
-  {id:62,ch:"Chương 3",q:"Mục đích xây dựng hệ thống thoát nước mặt đường?",opts:["Ngăn chặn nước thấm xuống nền đường làm giảm khả năng chịu lực","Không để nước ngập úng trên mặt đường gây khó khăn cho giao thông","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
-  {id:63,ch:"Chương 3",q:"Tác dụng của rãnh ngầm là để?",opts:["Cắt và hạ thấp mực nước ngầm","Thoát nước ngang đường","Thoát nước dọc đường","Cả A, B và C đều đúng"],ans:0},
-  {id:64,ch:"Chương 3",q:"Đối với đường có rãnh dọc hình tam giác định hình, tối đa bao nhiêu mét phải bố trí 1 cống cấu tạo thoát nước ngang?",opts:["100m","200m","250m","500m"],ans:2},
-  {id:65,ch:"Chương 3",q:"Chế độ làm việc nào của cống sẽ làm cho cống có tuổi thọ cao và nền đường ổn định nhất?",opts:["Bán áp","Có áp","Không áp","Không áp và bán áp"],ans:2},
-  {id:66,ch:"Chương 3",q:"Chế độ làm việc nào của cống sẽ làm cho cống kém an toàn nhất?",opts:["Bán áp","Có áp","Không áp","Không áp và bán áp"],ans:0},
-  {id:67,ch:"Chương 3",q:"Khi chiều cao taluy đào bằng bao nhiêu thì phải bố trí rãnh đỉnh?",opts:["≥ 6m","≥ 10m","≥ 15m","≥ 12m"],ans:0},
-  {id:68,ch:"Chương 3",q:"Tần suất tính lưu lượng của rãnh đỉnh và rãnh biên là?",opts:["1%","2%","4%","5%"],ans:3},
-  {id:69,ch:"Chương 3",q:"Chiều dài gia cố sau cống thường sử dụng là Lgc = __ D (D là đường kính cống)?",opts:["0,5","1","2","3"],ans:2},
-  {id:70,ch:"Chương 3",q:"Rãnh đỉnh khi thiết kế không nên sâu quá?",opts:["0,60m","1,00m","1,50m","2,00m"],ans:1},
-  {id:71,ch:"Chương 3",q:"Khi có nhiều cây trôi, vật lăn mà chưa đến mức phải làm cầu, nên dùng loại cống nào?",opts:["Cống tròn","Cống bản","Cống hộp","Cống vòm"],ans:3},
-  {id:72,ch:"Chương 3",q:"Tác dụng của tường cánh của cống là?",opts:["Để giữ ổn định cho nền đường tại vị trí cống","Để dẫn hướng dòng chảy và chống xói lở móng cống","Để chống xói lở móng cống","Để dẫn hướng dòng chảy và giữ ổn định cho nền đường tại vị trí cống"],ans:1},
-  {id:73,ch:"Chương 3",q:"Về mặt lý thuyết chiều dài cống phụ thuộc vào?",opts:["Chiều cao nền đắp, chiều rộng nền đường, đường kính cống và chiều dày móng cống","Chiều cao nền đắp, đường kính cống và độ dốc mái taluy","Chiều cao nền đắp, chiều rộng nền đường, đường kính cống và độ dốc mái taluy","Chiều rộng nền đường, độ dốc mái taluy và đường kính cống"],ans:2},
-  {id:74,ch:"Chương 3",q:"Cốt thép nào là cốt thép chịu lực trong cống tròn?",opts:["Cốt thép xoắn (lò xo)","Cốt thép dọc","Cốt thép định vị của 2 lồng thép (thép đai)","Tất cả A, B, C đều đúng"],ans:0},
-  {id:75,ch:"Chương 3",q:"Khi yêu cầu mỹ quan cao và giải tỏa mặt bằng gặp khó khăn, dùng loại rãnh nào?",opts:["Rãnh hình thang","Rãnh hình tam giác","Rãnh hình chữ nhật","Rãnh hình bán nguyệt"],ans:2},
-  {id:76,ch:"Chương 3",q:"Trong các loại mặt đường, loại nào làm việc theo nguyên lý cho cường độ và độ ổn định tốt nhất?",opts:["Nguyên lý Macadam","Nguyên lý cấp phối","Nguyên lý lèn xếp","Nguyên lý đá chèn đá"],ans:1},
-  {id:77,ch:"Chương 3",q:"Trong hai loại áo đường, loại nào có nền đất phía dưới ít phải tham gia chịu lực?",opts:["Áo đường cứng","Áo đường mềm","Cả A và B đều đúng","Cả A và B đều sai"],ans:0},
-  {id:78,ch:"Chương 3",q:"Chọn mô đun đàn hồi E₀ của nền đất dựa trên cơ sở nào?",opts:["Tính chất cơ lý của đất nền đường","Độ ẩm nền đất","Loại đất và độ ẩm tương đối của đất nền đường","Cả A và B đều đúng"],ans:2},
-  {id:79,ch:"Chương 3",q:"Theo TCCS38:2022/TCĐBVN, mô đun đàn hồi của vật liệu làm mặt đường được lấy ở thời điểm chế độ thủy nhiệt nào?",opts:["Thuận lợi nhất","Bất lợi nhất","Trung bình trong năm","Cả A, B và C đều sai"],ans:1},
-  {id:80,ch:"Chương 3",q:"Khi xác định Eyc theo TCCS38:2022, cần dựa vào?",opts:["Số trục xe tính toán và loại mặt đường","Trị số mô đun đàn hồi tối thiểu","Loại tải trọng trục tiêu chuẩn","Cả A, B và C đều đúng"],ans:3},
-  {id:81,ch:"Chương 3",q:"Thứ tự kiểm toán áo đường mềm theo TCCS38:2022 (giao thông thông thường)?",opts:["Cắt trượt → độ võng → kéo uốn","Độ võng → cắt trượt → kéo uốn","Kéo uốn → độ võng → cắt trượt","Độ võng → kéo uốn → cắt trượt"],ans:1},
-  {id:82,ch:"Chương 3",q:"Theo TCCS38:2022, chiều dày lớp tạo nhám tối thiểu là?",opts:["1,5cm","3,0cm","2,5cm","1,0cm"],ans:0},
-  {id:83,ch:"Chương 3",q:"Theo TCCS38:2022, chiều dày tối thiểu lớp BTNC12.5 và BTNC19 là?",opts:["1,5 lần đường kính hạt cốt liệu lớn nhất","2 lần đường kính hạt cốt liệu lớn nhất","3 lần đường kính hạt cốt liệu lớn nhất","2,5 lần đường kính hạt cốt liệu lớn nhất"],ans:1},
-  {id:84,ch:"Chương 3",q:"Theo TCCS38:2022, chiều dày tối thiểu lớp đá dăm là?",opts:["1,5 lần đường kính hạt cốt liệu lớn nhất","2 lần đường kính hạt cốt liệu lớn nhất","3 lần đường kính hạt cốt liệu lớn nhất","2,5 lần đường kính hạt cốt liệu lớn nhất"],ans:2},
-  {id:85,ch:"Chương 3",q:"Theo TCCS38:2022, khi kiểm toán theo tiêu chuẩn độ võng đàn hồi, mô đun đàn hồi của BTN lấy ứng với nhiệt độ tính toán là?",opts:["10–15°C","60°C","30°C","Cả A, B và C"],ans:2},
-  {id:86,ch:"Chương 3",q:"Vì sao bãi đỗ xe, trạm thu phí, trạm dừng xe buýt thường dùng mặt đường BTXM?",opts:["Dễ thi công, giá rẻ, vật liệu sẵn có","Cường độ lớn, tuổi thọ cao, chịu lực ngang tốt hơn mặt đường BTN","Độ nhám và khả năng chống thấm tốt","Cả B và C đều đúng"],ans:3},
-  {id:87,ch:"Chương 3",q:"Theo TCCS38:2022, khi kiểm toán theo tiêu chuẩn kéo uốn, mô đun đàn hồi của BTN lấy ứng với nhiệt độ?",opts:["10–15°C","60°C","30°C","Cả A, B và C"],ans:0},
-  {id:88,ch:"Chương 3",q:"Thiết kế cấu tạo áo đường mềm cấp nặng trở lên, thứ tự vật liệu hợp lý nhất (từ trên xuống) là?",opts:["BTNC12.5, BTNC19, ĐGCN25, cấp phối đá dăm","BTNC12.5, BTNC9.5, ĐGCN25, cấp phối đá dăm","BTNC12.5, ĐGCN25, BTNC19, cấp phối đá dăm","BTNC12.5, BTNC19, cấp phối đá dăm, cấp phối đá dăm gia cố xi măng"],ans:0},
-  {id:89,ch:"Chương 3",q:"Khi xác định Eyc theo TCCS38:2022, cần dựa vào?",opts:["Số trục xe tính toán và trị số mô đun đàn hồi tối thiểu","Cấp đường và loại tầng mặt kết cấu áo đường thiết kế","Số trục xe tính toán và loại mặt đường","Số trục xe tính toán, loại tầng mặt và trị số mô đun đàn hồi tối thiểu"],ans:3},
-  {id:90,ch:"Chương 3",q:"Mục đích của việc kiểm toán ứng suất cắt trong nền đất và lớp vật liệu kém dính là?",opts:["Hạn chế sự phát sinh nứt dẫn đến phá hoại","Hạn chế sự phát sinh biến dạng dẻo","Hạn chế sự phát triển hiện tượng mỏi trong vật liệu","Cả A, B, C đều sai"],ans:1},
-  {id:91,ch:"Chương 3",q:"Mục đích của việc kiểm toán ứng suất kéo uốn ở đáy lớp vật liệu liền khối là?",opts:["Hạn chế sự phát sinh nứt dẫn đến phá hoại","Hạn chế sự phát sinh biến dạng dẻo","Hạn chế hiện tượng mỏi trong vật liệu","Cả A, B và C đều đúng"],ans:0},
-  {id:92,ch:"Chương 3",q:"Số trục xe tính toán khi thiết kế kết cấu lề gia cố lấy bằng?",opts:["Số trục xe tính toán của làn xe cơ giới liền kề","35–50% số trục xe tính toán của làn xe cơ giới liền kề","35% số trục xe tính toán của làn xe cơ giới liền kề","> 50% số trục xe tính toán của làn xe cơ giới liền kề"],ans:1},
-  {id:93,ch:"Chương 3",q:"Khi xác định ứng suất cắt do trọng lượng bản thân Tav để tính theo tiêu chuẩn cắt trượt, cần dựa vào?",opts:["Bề dày tổng cộng các lớp nằm trên lớp tính toán","Lực dính tính toán của nền đất hoặc lớp vật liệu kém dính","Trị số ma sát trong φ của nền đất hoặc lớp vật liệu kém dính","Cả A và C đều đúng"],ans:3},
-  {id:94,ch:"Chương 3",q:"Thứ tự kiểm toán áo đường mềm tải trọng rất nặng theo TCCS38:2022?",opts:["Độ võng → cắt trượt → kéo uốn","Kéo uốn → độ võng → cắt trượt","Độ võng → kéo uốn → cắt trượt","Cắt trượt → kéo uốn → độ võng"],ans:2},
-  {id:95,ch:"Chương 3",q:"Tiêu chuẩn thiết kế áo đường mềm hiện hành ở Việt Nam là?",opts:["TCCS38:2022/TCĐBVN","TCCS39:2022/TCĐBVN","TCCS37:2022/TCĐBVN","Cả A và C"],ans:0},
-  {id:96,ch:"Chương 3",q:"Trong trường hợp thông thường, tải trọng trục tiêu chuẩn thiết kế nền mặt đường mềm là?",opts:["Trục đơn 100kN với bánh đôi","Trục đơn 120kN với bánh đôi","Tải trọng nặng đặc trưng quyết định bởi tư vấn và chủ đầu tư","Tải trọng nặng đặc trưng quyết định bởi tư vấn thiết kế"],ans:0},
-  {id:97,ch:"Chương 3",q:"Đối với áo đường cấp thấp B1 và B2, chỉ cần kiểm toán?",opts:["Tiêu chuẩn độ võng đàn hồi","Tiêu chuẩn kéo uốn trong các lớp vật liệu liền khối","Độ võng đàn hồi và kéo uốn","Tiêu chuẩn cắt trượt trong nền đất"],ans:0},
-  {id:98,ch:"Chương 3",q:"Để hạn chế nứt phản ánh, tổng bề dày tối thiểu tầng mặt nhựa cấp cao A1 đặt trực tiếp trên lớp móng gia cố XM là?",opts:["Bằng chiều dày lớp móng nửa cứng","Bằng chiều dày lớp móng nửa cứng và tối thiểu 10–12cm","Bằng chiều dày lớp móng nửa cứng và tối thiểu 14–18cm","Cả A, B và C đều đúng"],ans:2},
-  {id:99,ch:"Chương 3",q:"Các giải pháp hạn chế nứt phản ánh khi tầng mặt nhựa đặt trực tiếp trên lớp móng gia cố XM là?",opts:["Lớp hấp thụ ứng suất (SAMI)","Lưới địa kỹ thuật hay lưới sợi thủy tinh","Xẻ khe giả và chèn khe bằng vật liệu dẻo","Cả A, B và C đều đúng"],ans:3},
-  {id:100,ch:"Chương 3",q:"Theo TCCS38:2022, khi lượng giao thông nặng trở lên thì tầng móng yêu cầu sử dụng?",opts:["Hỗn hợp gia cố nhựa (ATB)","Hỗn hợp gia cố xi măng (CTB)","Cả A và/hoặc B","Không yêu cầu"],ans:2},
-  {id:101,ch:"Chương 3",q:"Theo TCCS38:2022, bề rộng đáy móng ít nhất phải bằng bề rộng tầng móng mỗi bên?",opts:["15cm","25cm","15cm và nên bằng bề rộng nền đường","20cm"],ans:2},
-  {id:102,ch:"Chương 3",q:"Trường hợp đường chuyên dùng có tải trọng đặc biệt, tải trọng thiết kế nền mặt đường mềm là?",opts:["Trục đơn 100kN với bánh đôi","Trục đơn 120kN với bánh đôi","Tải trọng nặng đặc trưng quyết định bởi tư vấn và chủ đầu tư","Tải trọng nặng đặc trưng quyết định bởi tư vấn thiết kế"],ans:2},
-  {id:103,ch:"Chương 3",q:"Theo TCCS38:2022, bề rộng lớp móng trên phải rộng hơn bề rộng tầng mặt mỗi bên?",opts:["15cm","25cm","15cm và nên bằng bê tông mặt đường","20cm"],ans:0},
-  {id:104,ch:"Chương 3",q:"Lớp đáy móng được bố trí chiều dày tối thiểu là?",opts:["30cm","15cm","10cm","20cm"],ans:0},
-  {id:105,ch:"Chương 3",q:"Mô đun đàn hồi của lớp đáy móng nên đạt yêu cầu?",opts:["E ≥ 20MPa","E ≥ 30MPa","E ≥ 50MPa","E ≥ 40MPa"],ans:2},
-  {id:106,ch:"Chương 3",q:"Thiết kế áo đường mềm cấp I–IV, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,95, H = 50cm","K ≥ 0,98, H = 50cm","Tất cả A, B, C đều sai"],ans:0},
-  {id:107,ch:"Chương 3",q:"Chọn loại tầng mặt áo đường nên căn cứ vào?",opts:["Cấp hạng kỹ thuật của đường","Khả năng công nghệ thi công và duy tu bảo dưỡng","Lưu lượng xe chạy và tốc độ xe chạy thiết kế","Cả A và C đều đúng"],ans:3},
-  {id:108,ch:"Chương 3",q:"Cấu tạo lớp đáy móng áo đường mềm cần đảm bảo?",opts:["Bề dày tối thiểu 30cm và K ≥ 0,98","Bề dày tối thiểu 30cm và E ≥ 50MPa","Bề dày tối thiểu 50cm và E ≥ 50MPa","Bề dày tối thiểu 50cm và K ≥ 0,98"],ans:1},
-  {id:109,ch:"Chương 3",q:"Tầng mặt áo đường được phân thành mấy cấp?",opts:["4","3","2","Cả A, B và C đều sai"],ans:0},
-  {id:110,ch:"Chương 3",q:"Mô đun đàn hồi các tầng lớp vật liệu trong kết cấu áo đường được lựa theo nguyên tắc nào?",opts:["Cường độ các lớp tăng theo chiều sâu","Cường độ các lớp giảm dần để phù hợp biểu đồ phân bổ ứng suất và hạ giá thành","Cường độ các lớp không nên thay đổi theo chiều sâu","Cả A, B, C đều đúng"],ans:1}
+  {id:1,ch:"Ô tô",q:"Nếu đường ô tô luôn luôn ổn định toàn khối khi?",opts:["Cường độ nền đường không được thay đổi theo thời gian, theo khí hậu, theo thời tiết, một cách bất lợi","Do độ bền khi chịu cắt trượt và không bị biến dạng quá nhiều dưới tác dụng của áp lực xe","Kích thước hình học và hình dạng của nền đường không bị phá hoại hoặc biến dạng trong mọi hoàn cảnh","Cả A, B và C đều đúng"],ans:3},
+  {id:2,ch:"Ô tô",q:"Biện pháp xử lý khi đắp nền đường trên sườn dốc 30% là?",opts:["Đánh bậc (Đánh cấp)","Dãy cỏ","Làm tường chắn","Cả A, B và C đều đúng"],ans:3},
+  {id:3,ch:"Ô tô",q:"Chế độ thủy nhiệt của nền đường loại nào là ổn định nhất?",opts:["Nền đường đào hoàn toàn","Nền đường đắp hoàn toàn","Nền đường đào chữ L","Nền đường nửa đào nửa đắp"],ans:1},
+  {id:4,ch:"Ô tô",q:"Các biện pháp cải thiện chế độ thủy nhiệt của nền đường?",opts:["Đầm nền chặt đất nền đường","Biện pháp đắp cao nền đường","Biện pháp thoát nước và ngăn chặn các nguồn ẩm","Cả A, B và C đều đúng"],ans:3},
+  {id:5,ch:"Ô tô",q:"Khi xây dựng nền đường trên sườn dốc, biện pháp đánh cấp được sử dụng để xử lý trong trường hợp độ dốc sườn dốc là?",opts:["≤ 20%","20% - 50%","> 50%","Cả A, B và C đều sai"],ans:1},
+  {id:6,ch:"Ô tô",q:"Đoạn nền đắp chịu tác dụng của nước chảy và sóng vỗ cần chọn hình thức gia cố taluy nào?",opts:["Trồng cỏ hoặc cây bụi","Bê tông đất sét","Đầm chặt mái taluy","Xây đá hộc hoặc lát các tấm đan bê tông"],ans:3},
+  {id:7,ch:"Ô tô",q:"Đối với đường cấp I, cấp II phải đảm bảo sức chịu tải CBR của 30cm trên cùng trong khu vực tác dụng của nền đường đạt tối thiểu bằng bao nhiêu?",opts:["8","6","5","4"],ans:0},
+  {id:8,ch:"Ô tô",q:"Nền đường phải luôn đảm bảo ổn định về mặt cường độ, nghĩa là?",opts:["Cường độ của nền đường không được thay đổi theo thời gian","Cường độ của nền đường thay đổi theo thời gian, theo điều kiện khí hậu thời tiết một cách bất lợi","Cường độ của nền đường không được thay đổi theo thời gian, theo điều kiện khí hậu, thời tiết một cách bất lợi","Cường độ của nền đường thay đổi theo thời gian, theo điều kiện khí hậu, thời tiết một cách thuận lợi"],ans:2},
+  {id:9,ch:"Ô tô",q:"Xác định chiều sâu hoạt động của đất nền đường, thông thường giả thiết n = 5–10 và với các tải trọng bánh xe thông thường sẽ tính được Za =?",opts:["< 0,5m","0,9 – 1,5m","0,5 – 0,8m","> 1,5m"],ans:1},
+  {id:10,ch:"Ô tô",q:"Tác dụng của nền đường là?",opts:["Khắc phục địa hình thiên nhiên nhằm tạo dải đất đủ rộng dọc theo tuyến đường","Làm cơ sở cho áo đường: lớp phía trên cùng với áo đường chịu tác dụng của tải trọng xe cộ","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
+  {id:11,ch:"Ô tô",q:"Độ dốc mái taluy nền đào thông dụng là bao nhiêu?",opts:["1:1,5","1:1","1,5:1","1:2"],ans:0},
+  {id:12,ch:"Ô tô",q:"Khi chọn độ dốc mái taluy nền đường đào dựa trên cơ sở nào?",opts:["Chiều sâu nền đào","Loại vật liệu đắp","Địa chất dưới chân nền đắp","Cả A, B và C đều đúng"],ans:0},
+  {id:13,ch:"Ô tô",q:"Cao độ thiết kế mép mặt đường ở những đoạn ven sông, cống phải cao hơn mức nước ngập theo tần suất tính toán tối thiểu là?",opts:["0,3m","0,5m","0,4m","A, B, C sai"],ans:1},
+  {id:14,ch:"Ô tô",q:"Khi xây dựng nền đường trên sườn dốc, trường hợp nào phải thiết kế công trình chống đỡ (tường chắn)?",opts:["> 20%","20 – 50%","> 50%","> 40%"],ans:2},
+  {id:15,ch:"Ô tô",q:"Thiết kế áo đường mềm cấp V–VI, tổng chiều dày < 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:3},
+  {id:16,ch:"Ô tô",q:"Trường hợp nào cần kiểm toán ổn định mái dốc taluy nền đường đắp trên đất thông thường?",opts:["Chiều cao taluy < 6m","Chiều cao taluy > 6m","Chiều cao taluy > 6 – 8m","Chiều cao taluy > 12m"],ans:1},
+  {id:17,ch:"Ô tô",q:"Thiết kế áo đường mềm cấp I–IV, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:0},
+  {id:18,ch:"Ô tô",q:"Đánh giá sự ổn định của nền đường đắp trên sườn dốc theo sơ đồ nào?",opts:["Mặt trượt phẳng","Mặt trượt gãy khúc","Mặt trượt quay","Cả A, B và C đều sai"],ans:0},
+  {id:19,ch:"Ô tô",q:"Thiết kế áo đường mềm cấp V–VI, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,98, H = 30cm","K ≥ 0,98, H = 50cm","K ≥ 0,95, H = 50cm"],ans:3},
+  {id:20,ch:"Ô tô",q:"Khi chọn độ dốc mái taluy nền đường đào dựa trên cơ sở nào? (câu 22)",opts:["Chiều sâu nền đào","Thế nằm của đất đá","Địa chất tại nền đào","Cả A, B và C"],ans:3},
+  {id:21,ch:"Ô tô",q:"Bê tông xi măng làm mặt đường theo TCCS39:2022/TCĐBVN có cường độ chịu nén tối thiểu là?",opts:["30 MPa","25 MPa","20 MPa","15 MPa"],ans:0},
+  {id:22,ch:"Ô tô",q:"Lớp móng trong kết cấu áo đường bê tông xi măng nhằm mục đích?",opts:["Giảm áp lực tải trọng ô tô xuống nền đất, hạn chế nước ngấm qua khe","Giảm tích lũy biến dạng ở góc và cạnh tấm, đảm bảo độ bằng phẳng","Đảm bảo ô tô, xe máy đi lại trong thời gian thi công","Cả A, B và C đều đúng"],ans:3},
+  {id:23,ch:"Ô tô",q:"Áo đường cứng là?",opts:["Kết cấu có lớp móng bằng đá dăm gia cố xi măng","Kết cấu có lớp móng bằng đá dăm gia cố nhựa","Kết cấu có lớp mặt hoặc lớp móng bằng bê tông xi măng","Kết cấu có lớp mặt hoặc lớp móng bằng bê tông nhựa"],ans:2},
+  {id:24,ch:"Ô tô",q:"Khoảng cách giữa các khe dọc trong mặt đường BTXM thường là?",opts:["> 5m","Không vượt quá 4,5m và thường bằng bề rộng một làn xe","= 5m","Cả A, B và C đều sai"],ans:1},
+  {id:25,ch:"Ô tô",q:"Mục đích của việc bố trí các khe co, dãn là?",opts:["Tạo điều kiện thuận lợi cho nước thấm qua tấm BTXM","Tăng khả năng an toàn cho phương tiện vận hành","Giảm ứng suất nhiệt trong tấm khi nhiệt độ thay đổi","Tăng khả năng chịu kéo khi uốn của tấm BTXM"],ans:2},
+  {id:26,ch:"Ô tô",q:"Chiều rộng lớp móng trên phải rộng hơn chiều rộng phần xe chạy mỗi bên bao nhiêu nếu dùng công nghệ ván khuôn trượt?",opts:["30cm","45cm","50cm","55cm"],ans:1},
+  {id:27,ch:"Ô tô",q:"Lớp ngăn cách trong kết cấu áo đường BTXM KHÔNG nhằm mục đích nào?",opts:["Giảm ma sát giữa đáy tấm BTXM và lớp móng bên dưới","Tăng ma sát giữa đáy tấm BTXM và lớp móng bên dưới","Ngăn không cho nước từ các khe nối thấm xuống bên dưới","Giữ nước cho quá trình hydrat hóa của BTXM"],ans:1},
+  {id:28,ch:"Ô tô",q:"Cốt thép trong khe nối giữa các tấm BTXM nhằm mục đích?",opts:["Truyền lực giữa các tấm BTXM liền kề","Cải thiện khả năng chống nứt của tấm BTXM","Tăng cường độ của tấm BTXM","Hạn chế phá hoại tại góc tấm"],ans:0},
+  {id:29,ch:"Ô tô",q:"Chiều rộng lớp móng trên phải rộng hơn mỗi bên bao nhiêu nếu dùng công nghệ thi công đơn giản?",opts:["30cm","45cm","50cm","65cm"],ans:3},
+  {id:30,ch:"Ô tô",q:"Mục đích của các khe co là?",opts:["Tạo điều kiện cho nước thấm qua tấm BTXM","Tăng khả năng an toàn cho phương tiện","Tạo không gian để tấm BTXM dịch chuyển khi thể tích thay đổi do nhiệt độ giảm","Xác định trước vị trí các khe nứt có thể xảy ra khi tấm BTXM co lại"],ans:3},
+  {id:31,ch:"Ô tô",q:"Mục đích của các khe giãn là?",opts:["Tạo không gian cho sự gia tăng thể tích của tấm BTXM khi nhiệt độ tăng lên","Hạn chế khối lượng bê tông tươi cần sản xuất cho mỗi mẻ","Giảm vận tốc, tăng độ an toàn khi vận hành phương tiện","Tăng khả năng chịu kéo khi uốn của tấm BTXM"],ans:0},
+  {id:32,ch:"Ô tô",q:"Theo TCCS39:2022/TCĐBVN chiều dài của tấm BTXM là?",opts:["5–6m","4–5m","6–7m","7–8m"],ans:0},
+  {id:33,ch:"Ô tô",q:"Theo TCCS39:2022/TCĐBVN, bê tông xi măng làm mặt đường có cường độ chịu kéo uốn tối thiểu là?",opts:["5 MPa","4 MPa","6 MPa","3 MPa"],ans:0},
+  {id:34,ch:"Ô tô",q:"Theo TCCS39:2022/TCĐBVN tỉ số chiều dài/chiều rộng tấm không nên vượt quá?",opts:["1,25 lần","1,35 lần","1,45 lần","1,55 lần"],ans:0},
+  {id:35,ch:"Ô tô",q:"Theo TCCS39:2022/TCĐBVN, phải bố trí lớp móng dưới khi quy mô giao thông thiết kế thuộc?",opts:["Cấp nặng","Cấp trung bình","Cấp nhẹ","Cả A, B và C đều đúng"],ans:3},
+  {id:36,ch:"Ô tô",q:"Kiểm tra ứng suất kéo uốn của tấm BTXM khi tải trọng bánh xe đặt ở đâu?",opts:["Đặt giữa tấm","Đặt ở góc tấm","Đặt ở giữa cạnh dọc tấm","Phải kiểm tra cả 3 vị trí"],ans:3},
+  {id:37,ch:"Ô tô",q:"Khi tính lún nền đường đắp trên đất yếu cần tính?",opts:["Độ lún tức thời, từ biến","Lún cố kết","Độ lún theo thời gian","Cả A, B và C đều đúng"],ans:3},
+  {id:38,ch:"Ô tô",q:"Thế nào là lún cố kết?",opts:["Lún do nước trong lỗ rỗng thoát ra và đất yếu bị nén chặt","Lún do biến dạng ngang không thoát nước","Cả A và B đều đúng","Cả A và B đều sai"],ans:0},
+  {id:39,ch:"Ô tô",q:"Khi xử lý nền đắp trên lớp đất yếu có chiều dài lớn, cường độ yêu cầu cao, biện pháp nào tốt nhất?",opts:["Đào bỏ một phần lớp đất yếu và làm bệ phản áp","Dùng vật liệu nhẹ để đắp","Dùng vải địa kỹ thuật bất thấm","Dùng cọc cát"],ans:3},
+  {id:40,ch:"Ô tô",q:"Trường hợp nào phải dùng tầng đệm cát khi đắp nền đường trên đất yếu?",opts:["Đắp trực tiếp trên đất yếu","Đào một phần hay toàn bộ tầng đất yếu","Sử dụng giếng cát hay bấc thấm","Tất cả 3 trường hợp trên"],ans:3},
+  {id:41,ch:"Ô tô",q:"Khi tính toán độ lún tổng cộng của nền đường đắp trên đất yếu, tải trọng gây lún phải xét đến?",opts:["Chỉ tải trọng nền đắp thiết kế, không xét đắp gia tải và xe cộ","Gồm tải trọng nền đắp, phần đắp phản áp và tải trọng xe cộ","Gồm phần đắp gia tải trước, không xét xe cộ","Cả A, B và C đều sai"],ans:3},
+  {id:42,ch:"Ô tô",q:"Khi tính toán ổn định nền đường đắp trên đất yếu thì tải trọng xe?",opts:["Không xét đến","Đổi thành lực tập trung","Quy đổi thành lớp đất đắp tương đương","Cả A, B và C đều sai"],ans:2},
+  {id:43,ch:"Ô tô",q:"Lún tức thời do?",opts:["Biến dạng ngang không thoát nước, xét đến khả năng nở hông của đất yếu","Nước trong lỗ rỗng thoát ra","Tải trọng xe tác dụng","Tải trọng xe trùng phục"],ans:0},
+  {id:44,ch:"Ô tô",q:"Khi phân mảnh mặt trượt tròn khoét xuống vùng đất yếu, hệ số ổn định nhỏ nhất Kmin là?",opts:["1,20","1,30","1,40","1,50"],ans:1},
+  {id:45,ch:"Ô tô",q:"Độ lún cố kết cho phép còn lại trong 1 năm sau thi công với đường cao tốc, Vlk ≥ 80 km/h, tầng mặt cấp cao A1, đoạn nền đắp thông thường?",opts:["≤ 10cm","≤ 20cm","≤ 30cm","≤ 40cm"],ans:0},
+  {id:46,ch:"Ô tô",q:"Độ lún cố kết cho phép còn lại trong 1 năm sau thi công với đường Vlk ≤ 60 km/h, tầng mặt cấp cao A1, đoạn nền đắp thông thường?",opts:["≤ 10cm","≤ 20cm","≤ 30cm","≤ 40cm"],ans:1},
+  {id:47,ch:"Ô tô",q:"Ưu điểm của bệ phản áp là?",opts:["Tăng độ ổn định và cho phép đắp nền đường với chiều cao lớn hơn","Phòng lũ, chống sóng, chống thấm nước","Làm tăng độ lún nền đường","Cả A và B"],ans:0},
+  {id:48,ch:"Ô tô",q:"Vải địa kỹ thuật tăng cường sẽ?",opts:["Cải thiện cường độ chống trượt sâu","Chống được sự lún trồi","Giảm độ lún","Tăng nhanh quá trình cố kết"],ans:0},
+  {id:49,ch:"Ô tô",q:"Trong các tiết diện rãnh, loại nào có khả năng thoát nước tốt nhất?",opts:["Hình thang","Hình tam giác","Hình chữ nhật","Hình bán nguyệt"],ans:3},
+  {id:50,ch:"Ô tô",q:"Kiểm tra khả năng thoát nước của rãnh tại vị trí nào?",opts:["Đầu rãnh","Giữa rãnh","Cuối rãnh","Không cần kiểm tra"],ans:2},
+  {id:51,ch:"Ô tô",q:"Trong điều kiện thông thường, độ dốc tối thiểu của rãnh là?",opts:["0,3%","0,4%","0,5%","Bằng độ dốc trắc dọc"],ans:0},
+  {id:52,ch:"Ô tô",q:"Cao độ mặt đường tại vị trí cống tròn phải cao hơn đỉnh cống tối thiểu là?",opts:["0,5m","Bằng chiều dày kết cấu áo đường","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
+  {id:53,ch:"Ô tô",q:"Khi thiết kế công trình thoát nước ngang đường, thường sử dụng cống tròn do?",opts:["Giá rẻ, dễ cơ giới hóa trong thi công","Khả năng chịu lực tốt trong mọi trường hợp","Thoát nước tốt","Cả A và C đều đúng"],ans:0},
+  {id:54,ch:"Ô tô",q:"Cao độ mép rãnh phải lớn hơn mực nước chảy trong rãnh tối thiểu là?",opts:["5cm","15cm","25cm","35cm"],ans:1},
+  {id:55,ch:"Ô tô",q:"Đối với đường có rãnh dọc hình thang định hình, tối đa bao nhiêu mét phải bố trí 1 cống cấu tạo thoát nước ngang?",opts:["400m","500m","600m","700m"],ans:1},
+  {id:56,ch:"Ô tô",q:"Các chế độ làm việc của cống?",opts:["Có áp và bán áp","Không áp, có áp và cao áp","Không áp, bán áp và cao áp","Không áp, bán áp và có áp"],ans:3},
+  {id:57,ch:"Ô tô",q:"Rãnh tiết diện hình tam giác thường dùng ở những nơi?",opts:["Có điều kiện thoát nước không tốt, địa chất dễ đào","Có địa chất đảm bảo nước thấm nhanh xuống phía dưới","Có điều kiện thoát nước tốt, địa chất cứng, thi công bằng máy đào rãnh hình tam giác","Cả A, B và C đều sai"],ans:2},
+  {id:58,ch:"Ô tô",q:"Bố trí rãnh đỉnh khi?",opts:["Rãnh dọc bị hỏng","Lưu lượng nước từ lưu vực đổ về đường lớn, rãnh dọc không thoát hết","Cả A và B đều đúng","Cả A và B đều sai"],ans:1},
+  {id:59,ch:"Ô tô",q:"Tác dụng của rãnh ngầm là?",opts:["Mao dẫn nước ngầm","Làm cho mức nước ngầm đứng yên","Hạ thấp mức nước ngầm","Thoát nước từ nền đường thấm xuống"],ans:2},
+  {id:60,ch:"Ô tô",q:"Nên chọn khẩu độ cống không nhỏ hơn bao nhiêu để tiện cho việc sửa chữa?",opts:["Không nhỏ hơn 1m","Không nhỏ hơn 0,5m","Nhỏ hơn 1m","Nhỏ hơn 0,5m"],ans:0},
+  {id:61,ch:"Ô tô",q:"Cao độ thiết kế nền đường ở các đoạn ven sông, cống có áp và vùng ngập nước thường xuyên phải cao hơn mực nước tính toán tối thiểu là?",opts:["0,3m","0,4m","0,5m","1,0m"],ans:2},
+  {id:62,ch:"Ô tô",q:"Mục đích xây dựng hệ thống thoát nước mặt đường?",opts:["Ngăn chặn nước thấm xuống nền đường làm giảm khả năng chịu lực","Không để nước ngập úng trên mặt đường gây khó khăn cho giao thông","Cả A và B đều đúng","Cả A và B đều sai"],ans:2},
+  {id:63,ch:"Ô tô",q:"Tác dụng của rãnh ngầm là để?",opts:["Cắt và hạ thấp mực nước ngầm","Thoát nước ngang đường","Thoát nước dọc đường","Cả A, B và C đều đúng"],ans:0},
+  {id:64,ch:"Ô tô",q:"Đối với đường có rãnh dọc hình tam giác định hình, tối đa bao nhiêu mét phải bố trí 1 cống cấu tạo thoát nước ngang?",opts:["100m","200m","250m","500m"],ans:2},
+  {id:65,ch:"Ô tô",q:"Chế độ làm việc nào của cống sẽ làm cho cống có tuổi thọ cao và nền đường ổn định nhất?",opts:["Bán áp","Có áp","Không áp","Không áp và bán áp"],ans:2},
+  {id:66,ch:"Ô tô",q:"Chế độ làm việc nào của cống sẽ làm cho cống kém an toàn nhất?",opts:["Bán áp","Có áp","Không áp","Không áp và bán áp"],ans:0},
+  {id:67,ch:"Ô tô",q:"Khi chiều cao taluy đào bằng bao nhiêu thì phải bố trí rãnh đỉnh?",opts:["≥ 6m","≥ 10m","≥ 15m","≥ 12m"],ans:0},
+  {id:68,ch:"Ô tô",q:"Tần suất tính lưu lượng của rãnh đỉnh và rãnh biên là?",opts:["1%","2%","4%","5%"],ans:3},
+  {id:69,ch:"Ô tô",q:"Chiều dài gia cố sau cống thường sử dụng là Lgc = __ D (D là đường kính cống)?",opts:["0,5","1","2","3"],ans:2},
+  {id:70,ch:"Ô tô",q:"Rãnh đỉnh khi thiết kế không nên sâu quá?",opts:["0,60m","1,00m","1,50m","2,00m"],ans:1},
+  {id:71,ch:"Ô tô",q:"Khi có nhiều cây trôi, vật lăn mà chưa đến mức phải làm cầu, nên dùng loại cống nào?",opts:["Cống tròn","Cống bản","Cống hộp","Cống vòm"],ans:3},
+  {id:72,ch:"Ô tô",q:"Tác dụng của tường cánh của cống là?",opts:["Để giữ ổn định cho nền đường tại vị trí cống","Để dẫn hướng dòng chảy và chống xói lở móng cống","Để chống xói lở móng cống","Để dẫn hướng dòng chảy và giữ ổn định cho nền đường tại vị trí cống"],ans:1},
+  {id:73,ch:"Ô tô",q:"Về mặt lý thuyết chiều dài cống phụ thuộc vào?",opts:["Chiều cao nền đắp, chiều rộng nền đường, đường kính cống và chiều dày móng cống","Chiều cao nền đắp, đường kính cống và độ dốc mái taluy","Chiều cao nền đắp, chiều rộng nền đường, đường kính cống và độ dốc mái taluy","Chiều rộng nền đường, độ dốc mái taluy và đường kính cống"],ans:2},
+  {id:74,ch:"Ô tô",q:"Cốt thép nào là cốt thép chịu lực trong cống tròn?",opts:["Cốt thép xoắn (lò xo)","Cốt thép dọc","Cốt thép định vị của 2 lồng thép (thép đai)","Tất cả A, B, C đều đúng"],ans:0},
+  {id:75,ch:"Ô tô",q:"Khi yêu cầu mỹ quan cao và giải tỏa mặt bằng gặp khó khăn, dùng loại rãnh nào?",opts:["Rãnh hình thang","Rãnh hình tam giác","Rãnh hình chữ nhật","Rãnh hình bán nguyệt"],ans:2},
+  {id:76,ch:"Ô tô",q:"Trong các loại mặt đường, loại nào làm việc theo nguyên lý cho cường độ và độ ổn định tốt nhất?",opts:["Nguyên lý Macadam","Nguyên lý cấp phối","Nguyên lý lèn xếp","Nguyên lý đá chèn đá"],ans:1},
+  {id:77,ch:"Ô tô",q:"Trong hai loại áo đường, loại nào có nền đất phía dưới ít phải tham gia chịu lực?",opts:["Áo đường cứng","Áo đường mềm","Cả A và B đều đúng","Cả A và B đều sai"],ans:0},
+  {id:78,ch:"Ô tô",q:"Chọn mô đun đàn hồi E₀ của nền đất dựa trên cơ sở nào?",opts:["Tính chất cơ lý của đất nền đường","Độ ẩm nền đất","Loại đất và độ ẩm tương đối của đất nền đường","Cả A và B đều đúng"],ans:2},
+  {id:79,ch:"Ô tô",q:"Theo TCCS38:2022/TCĐBVN, mô đun đàn hồi của vật liệu làm mặt đường được lấy ở thời điểm chế độ thủy nhiệt nào?",opts:["Thuận lợi nhất","Bất lợi nhất","Trung bình trong năm","Cả A, B và C đều sai"],ans:1},
+  {id:80,ch:"Ô tô",q:"Khi xác định Eyc theo TCCS38:2022, cần dựa vào?",opts:["Số trục xe tính toán và loại mặt đường","Trị số mô đun đàn hồi tối thiểu","Loại tải trọng trục tiêu chuẩn","Cả A, B và C đều đúng"],ans:3},
+  {id:81,ch:"Ô tô",q:"Thứ tự kiểm toán áo đường mềm theo TCCS38:2022 (giao thông thông thường)?",opts:["Cắt trượt → độ võng → kéo uốn","Độ võng → cắt trượt → kéo uốn","Kéo uốn → độ võng → cắt trượt","Độ võng → kéo uốn → cắt trượt"],ans:1},
+  {id:82,ch:"Ô tô",q:"Theo TCCS38:2022, chiều dày lớp tạo nhám tối thiểu là?",opts:["1,5cm","3,0cm","2,5cm","1,0cm"],ans:0},
+  {id:83,ch:"Ô tô",q:"Theo TCCS38:2022, chiều dày tối thiểu lớp BTNC12.5 và BTNC19 là?",opts:["1,5 lần đường kính hạt cốt liệu lớn nhất","2 lần đường kính hạt cốt liệu lớn nhất","3 lần đường kính hạt cốt liệu lớn nhất","2,5 lần đường kính hạt cốt liệu lớn nhất"],ans:1},
+  {id:84,ch:"Ô tô",q:"Theo TCCS38:2022, chiều dày tối thiểu lớp đá dăm là?",opts:["1,5 lần đường kính hạt cốt liệu lớn nhất","2 lần đường kính hạt cốt liệu lớn nhất","3 lần đường kính hạt cốt liệu lớn nhất","2,5 lần đường kính hạt cốt liệu lớn nhất"],ans:2},
+  {id:85,ch:"Ô tô",q:"Theo TCCS38:2022, khi kiểm toán theo tiêu chuẩn độ võng đàn hồi, mô đun đàn hồi của BTN lấy ứng với nhiệt độ tính toán là?",opts:["10–15°C","60°C","30°C","Cả A, B và C"],ans:2},
+  {id:86,ch:"Ô tô",q:"Vì sao bãi đỗ xe, trạm thu phí, trạm dừng xe buýt thường dùng mặt đường BTXM?",opts:["Dễ thi công, giá rẻ, vật liệu sẵn có","Cường độ lớn, tuổi thọ cao, chịu lực ngang tốt hơn mặt đường BTN","Độ nhám và khả năng chống thấm tốt","Cả B và C đều đúng"],ans:3},
+  {id:87,ch:"Ô tô",q:"Theo TCCS38:2022, khi kiểm toán theo tiêu chuẩn kéo uốn, mô đun đàn hồi của BTN lấy ứng với nhiệt độ?",opts:["10–15°C","60°C","30°C","Cả A, B và C"],ans:0},
+  {id:88,ch:"Ô tô",q:"Thiết kế cấu tạo áo đường mềm cấp nặng trở lên, thứ tự vật liệu hợp lý nhất (từ trên xuống) là?",opts:["BTNC12.5, BTNC19, ĐGCN25, cấp phối đá dăm","BTNC12.5, BTNC9.5, ĐGCN25, cấp phối đá dăm","BTNC12.5, ĐGCN25, BTNC19, cấp phối đá dăm","BTNC12.5, BTNC19, cấp phối đá dăm, cấp phối đá dăm gia cố xi măng"],ans:0},
+  {id:89,ch:"Ô tô",q:"Khi xác định Eyc theo TCCS38:2022, cần dựa vào?",opts:["Số trục xe tính toán và trị số mô đun đàn hồi tối thiểu","Cấp đường và loại tầng mặt kết cấu áo đường thiết kế","Số trục xe tính toán và loại mặt đường","Số trục xe tính toán, loại tầng mặt và trị số mô đun đàn hồi tối thiểu"],ans:3},
+  {id:90,ch:"Ô tô",q:"Mục đích của việc kiểm toán ứng suất cắt trong nền đất và lớp vật liệu kém dính là?",opts:["Hạn chế sự phát sinh nứt dẫn đến phá hoại","Hạn chế sự phát sinh biến dạng dẻo","Hạn chế sự phát triển hiện tượng mỏi trong vật liệu","Cả A, B, C đều sai"],ans:1},
+  {id:91,ch:"Ô tô",q:"Mục đích của việc kiểm toán ứng suất kéo uốn ở đáy lớp vật liệu liền khối là?",opts:["Hạn chế sự phát sinh nứt dẫn đến phá hoại","Hạn chế sự phát sinh biến dạng dẻo","Hạn chế hiện tượng mỏi trong vật liệu","Cả A, B và C đều đúng"],ans:0},
+  {id:92,ch:"Ô tô",q:"Số trục xe tính toán khi thiết kế kết cấu lề gia cố lấy bằng?",opts:["Số trục xe tính toán của làn xe cơ giới liền kề","35–50% số trục xe tính toán của làn xe cơ giới liền kề","35% số trục xe tính toán của làn xe cơ giới liền kề","> 50% số trục xe tính toán của làn xe cơ giới liền kề"],ans:1},
+  {id:93,ch:"Ô tô",q:"Khi xác định ứng suất cắt do trọng lượng bản thân Tav để tính theo tiêu chuẩn cắt trượt, cần dựa vào?",opts:["Bề dày tổng cộng các lớp nằm trên lớp tính toán","Lực dính tính toán của nền đất hoặc lớp vật liệu kém dính","Trị số ma sát trong φ của nền đất hoặc lớp vật liệu kém dính","Cả A và C đều đúng"],ans:3},
+  {id:94,ch:"Ô tô",q:"Thứ tự kiểm toán áo đường mềm tải trọng rất nặng theo TCCS38:2022?",opts:["Độ võng → cắt trượt → kéo uốn","Kéo uốn → độ võng → cắt trượt","Độ võng → kéo uốn → cắt trượt","Cắt trượt → kéo uốn → độ võng"],ans:2},
+  {id:95,ch:"Ô tô",q:"Tiêu chuẩn thiết kế áo đường mềm hiện hành ở Việt Nam là?",opts:["TCCS38:2022/TCĐBVN","TCCS39:2022/TCĐBVN","TCCS37:2022/TCĐBVN","Cả A và C"],ans:0},
+  {id:96,ch:"Ô tô",q:"Trong trường hợp thông thường, tải trọng trục tiêu chuẩn thiết kế nền mặt đường mềm là?",opts:["Trục đơn 100kN với bánh đôi","Trục đơn 120kN với bánh đôi","Tải trọng nặng đặc trưng quyết định bởi tư vấn và chủ đầu tư","Tải trọng nặng đặc trưng quyết định bởi tư vấn thiết kế"],ans:0},
+  {id:97,ch:"Ô tô",q:"Đối với áo đường cấp thấp B1 và B2, chỉ cần kiểm toán?",opts:["Tiêu chuẩn độ võng đàn hồi","Tiêu chuẩn kéo uốn trong các lớp vật liệu liền khối","Độ võng đàn hồi và kéo uốn","Tiêu chuẩn cắt trượt trong nền đất"],ans:0},
+  {id:98,ch:"Ô tô",q:"Để hạn chế nứt phản ánh, tổng bề dày tối thiểu tầng mặt nhựa cấp cao A1 đặt trực tiếp trên lớp móng gia cố XM là?",opts:["Bằng chiều dày lớp móng nửa cứng","Bằng chiều dày lớp móng nửa cứng và tối thiểu 10–12cm","Bằng chiều dày lớp móng nửa cứng và tối thiểu 14–18cm","Cả A, B và C đều đúng"],ans:2},
+  {id:99,ch:"Ô tô",q:"Các giải pháp hạn chế nứt phản ánh khi tầng mặt nhựa đặt trực tiếp trên lớp móng gia cố XM là?",opts:["Lớp hấp thụ ứng suất (SAMI)","Lưới địa kỹ thuật hay lưới sợi thủy tinh","Xẻ khe giả và chèn khe bằng vật liệu dẻo","Cả A, B và C đều đúng"],ans:3},
+  {id:100,ch:"Ô tô",q:"Theo TCCS38:2022, khi lượng giao thông nặng trở lên thì tầng móng yêu cầu sử dụng?",opts:["Hỗn hợp gia cố nhựa (ATB)","Hỗn hợp gia cố xi măng (CTB)","Cả A và/hoặc B","Không yêu cầu"],ans:2},
+  {id:101,ch:"Ô tô",q:"Theo TCCS38:2022, bề rộng đáy móng ít nhất phải bằng bề rộng tầng móng mỗi bên?",opts:["15cm","25cm","15cm và nên bằng bề rộng nền đường","20cm"],ans:2},
+  {id:102,ch:"Ô tô",q:"Trường hợp đường chuyên dùng có tải trọng đặc biệt, tải trọng thiết kế nền mặt đường mềm là?",opts:["Trục đơn 100kN với bánh đôi","Trục đơn 120kN với bánh đôi","Tải trọng nặng đặc trưng quyết định bởi tư vấn và chủ đầu tư","Tải trọng nặng đặc trưng quyết định bởi tư vấn thiết kế"],ans:2},
+  {id:103,ch:"Ô tô",q:"Theo TCCS38:2022, bề rộng lớp móng trên phải rộng hơn bề rộng tầng mặt mỗi bên?",opts:["15cm","25cm","15cm và nên bằng bê tông mặt đường","20cm"],ans:0},
+  {id:104,ch:"Ô tô",q:"Lớp đáy móng được bố trí chiều dày tối thiểu là?",opts:["30cm","15cm","10cm","20cm"],ans:0},
+  {id:105,ch:"Ô tô",q:"Mô đun đàn hồi của lớp đáy móng nên đạt yêu cầu?",opts:["E ≥ 20MPa","E ≥ 30MPa","E ≥ 50MPa","E ≥ 40MPa"],ans:2},
+  {id:106,ch:"Ô tô",q:"Thiết kế áo đường mềm cấp I–IV, tổng chiều dày > 60cm, lớp đất trên cùng dưới đáy áo đường yêu cầu?",opts:["K ≥ 0,95, H = 30cm","K ≥ 0,95, H = 50cm","K ≥ 0,98, H = 50cm","Tất cả A, B, C đều sai"],ans:0},
+  {id:107,ch:"Ô tô",q:"Chọn loại tầng mặt áo đường nên căn cứ vào?",opts:["Cấp hạng kỹ thuật của đường","Khả năng công nghệ thi công và duy tu bảo dưỡng","Lưu lượng xe chạy và tốc độ xe chạy thiết kế","Cả A và C đều đúng"],ans:3},
+  {id:108,ch:"Ô tô",q:"Cấu tạo lớp đáy móng áo đường mềm cần đảm bảo?",opts:["Bề dày tối thiểu 30cm và K ≥ 0,98","Bề dày tối thiểu 30cm và E ≥ 50MPa","Bề dày tối thiểu 50cm và E ≥ 50MPa","Bề dày tối thiểu 50cm và K ≥ 0,98"],ans:1},
+  {id:109,ch:"Ô tô",q:"Tầng mặt áo đường được phân thành mấy cấp?",opts:["4","3","2","Cả A, B và C đều sai"],ans:0},
+  {id:110,ch:"Ô tô",q:"Mô đun đàn hồi các tầng lớp vật liệu trong kết cấu áo đường được lựa theo nguyên tắc nào?",opts:["Cường độ các lớp tăng theo chiều sâu","Cường độ các lớp giảm dần để phù hợp biểu đồ phân bổ ứng suất và hạ giá thành","Cường độ các lớp không nên thay đổi theo chiều sâu","Cả A, B, C đều đúng"],ans:1}
 ];
 
-const CHAPTERS = ["Tất cả", "Chương 1", "Chương 2", "Chương 3"];
+const CHAPTERS = ["Tất cả", "Ô tô"];
 const LABELS = ["A","B","C","D"];
 
 let state = {
@@ -232,7 +232,8 @@ let examState = {
   phase: 'start',
   questions: [],
   answers: {},
-  idx: 0
+  idx: 0,
+  chapter: 'Tất cả'
 };
 
 let appMode = 'practice';
@@ -358,9 +359,16 @@ function switchMode(mode) {
 
 // ========== EXAM MODE ==========
 function startExam() {
-  const pool = shuffle(ALL_QUESTIONS).slice(0, 30);
-  examState = { phase: 'doing', questions: pool, answers: {}, idx: 0 };
+  let base = ALL_QUESTIONS;
+  if (examState.chapter !== "Tất cả") base = base.filter(q => q.ch === examState.chapter);
+  const pool = shuffle(base).slice(0, Math.min(30, base.length));
+  examState = { phase: 'doing', questions: pool, answers: {}, idx: 0, chapter: examState.chapter };
   render();
+}
+
+function examSetChapter(ch) {
+  examState.chapter = ch;
+  renderExamStart();
 }
 
 function examSelectAnswer(i) {
@@ -374,10 +382,10 @@ function examGoTo(idx) {
 }
 
 function examPrev() { if(examState.idx > 0){ examState.idx--; render(); } }
-function examNext() { if(examState.idx < 29){ examState.idx++; render(); } }
+function examNext() { if(examState.idx < examState.questions.length-1){ examState.idx++; render(); } }
 
 function submitExam() {
-  const unanswered = 30 - Object.keys(examState.answers).length;
+  const unanswered = examState.questions.length - Object.keys(examState.answers).length;
   if (unanswered > 0) {
     if (!confirm(`Bạn còn ${unanswered} câu chưa trả lời. Bạn có muốn nộp bài không?`)) return;
   }
@@ -392,7 +400,7 @@ function examReview() {
 }
 
 function resetExam() {
-  examState = { phase: 'start', questions: [], answers: {}, idx: 0 };
+  examState = { phase: 'start', questions: [], answers: {}, idx: 0, chapter: examState.chapter };
   render();
 }
 
@@ -402,18 +410,26 @@ function renderExamStart() {
     <button class="mode-btn${appMode==='practice'?' active':''}" onclick="switchMode('practice')">📚 Luyện tập</button>
     <button class="mode-btn${appMode==='exam'?' active':''}" onclick="switchMode('exam')">📝 Kiểm tra</button>
   </div>`;
+  const examChapters = ["Tất cả", ...new Set(ALL_QUESTIONS.map(q => q.ch))];
+  const chapterFilterRow = `<div class="filter-row" style="justify-content:center">
+    ${examChapters.map(ch => `<button class="filter-btn${examState.chapter===ch?' active':''}" onclick="examSetChapter('${ch}')">${ch}</button>`).join('')}
+  </div>`;
+  const pool = examState.chapter === "Tất cả" ? ALL_QUESTIONS : ALL_QUESTIONS.filter(q => q.ch === examState.chapter);
+  const qCount = Math.min(30, pool.length);
   app.innerHTML = modeTabs + `
     <div class="exam-start-card">
       <div style="font-size:36px;margin-bottom:0.5rem">📝</div>
-      <h2>Kiểm tra Nền Mặt Đường</h2>
-      <p>Bài kiểm tra gồm 30 câu hỏi ngẫu nhiên từ toàn bộ nội dung.<br>Chấm điểm theo thang điểm 10.</p>
+      <h2>Kiểm tra ${examState.chapter === "Tất cả" ? "Tổng hợp" : examState.chapter}</h2>
+      <p>Chọn chương/môn muốn kiểm tra bên dưới.</p>
+      ${chapterFilterRow}
+      <p>Bài kiểm tra gồm ${qCount} câu hỏi ngẫu nhiên.<br>Chấm điểm theo thang điểm 10.</p>
       <ul class="exam-info-list">
-        <li>📌 30 câu hỏi trắc nghiệm ngẫu nhiên</li>
-        <li>📊 Thang điểm 10 (mỗi câu đúng = 1/3 điểm)</li>
+        <li>📌 ${qCount} câu hỏi trắc nghiệm ngẫu nhiên</li>
+        <li>📊 Thang điểm 10 (mỗi câu đúng = ${(10/qCount).toFixed(2)} điểm)</li>
         <li>✅ Điểm đạt: từ 5.0 trở lên</li>
-        <li>🔀 Câu hỏi được rút ngẫu nhiên từ ${ALL_QUESTIONS.length} câu</li>
+        <li>🔀 Câu hỏi được rút ngẫu nhiên từ ${pool.length} câu</li>
       </ul>
-      <button class="nav-btn primary" onclick="startExam()" style="padding:12px 32px;font-size:15px">Bắt đầu kiểm tra →</button>
+      <button class="nav-btn primary" onclick="startExam()" style="padding:12px 32px;font-size:15px"${qCount===0?' disabled':''}>Bắt đầu kiểm tra →</button>
     </div>`;
 }
 
@@ -434,7 +450,7 @@ function renderExam(modeTabs) {
   const q = examState.questions[examState.idx];
   const chosen = examState.answers[examState.idx];
   const answeredCount = Object.keys(examState.answers).length;
-  const pct = Math.round((answeredCount / 30) * 100);
+  const pct = Math.round((answeredCount / examState.questions.length) * 100);
 
   const navDots = examState.questions.map((_, i) => {
     let cls = 'q-nav-dot';
@@ -448,8 +464,8 @@ function renderExam(modeTabs) {
       <div class="source-credit">Nguồn: Lê Văn Nam - QLXD K65</div>
       <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
       <div class="meta">
-        <span class="exam-progress-text">${q.ch} • Đã trả lời: ${answeredCount}/30</span>
-        <span class="score-badge">Câu ${examState.idx+1}/30</span>
+        <span class="exam-progress-text">${q.ch} • Đã trả lời: ${answeredCount}/${examState.questions.length}</span>
+        <span class="score-badge">Câu ${examState.idx+1}/${examState.questions.length}</span>
       </div>
     </div>
     <div class="card">
@@ -465,7 +481,7 @@ function renderExam(modeTabs) {
     </div>
     <div class="nav-row">
       <button class="nav-btn" onclick="examPrev()" ${examState.idx===0?'disabled':''}>← Trước</button>
-      ${examState.idx < 29
+      ${examState.idx < examState.questions.length-1
         ? `<button class="nav-btn primary" onclick="examNext()">Tiếp →</button>`
         : `<button class="nav-btn primary" onclick="submitExam()">Nộp bài ✓</button>`}
     </div>
@@ -484,8 +500,8 @@ function renderExamResult(modeTabs) {
   examState.questions.forEach((q, i) => {
     if (examState.answers[i] === q.ans) correct++;
   });
-  const score10 = Math.round((correct / 30) * 10 * 10) / 10;
-  const pct = Math.round((correct / 30) * 100);
+  const score10 = Math.round((correct / examState.questions.length) * 10 * 10) / 10;
+  const pct = Math.round((correct / examState.questions.length) * 100);
   const pass = score10 >= 5;
 
   let grade = '';
@@ -632,9 +648,12 @@ initQuiz();
   </div>
   <div style="font-size:12px;color:#9ca3af;margin-bottom:10px">Chỉ quản trị viên mới được truy cập</div>
 
-  <div class="admin-tabs">
+  <div class="admin-tabs" style="flex-wrap:wrap;gap:4px">
     <button class="admin-tab active" onclick="switchTab('devices')">📱 Thiết bị</button>
     <button class="admin-tab" onclick="switchTab('answers')">✏️ Đáp án</button>
+    <button class="admin-tab" onclick="switchTab('addq')">➕ Câu hỏi</button>
+    <button class="admin-tab" onclick="switchTab('bulkimport')">📥 Nhập hàng loạt</button>
+    <button class="admin-tab" onclick="switchTab('addsubject')">📚 Thêm môn</button>
     <button class="admin-tab" onclick="switchTab('password')">🔑 Mật khẩu</button>
   </div>
 
@@ -658,6 +677,79 @@ initQuiz();
     </div>
     <div id="answerList" style="max-height:360px;overflow-y:auto;display:flex;flex-direction:column;gap:8px"></div>
     <div id="ansMsg" class="admin-msg"></div>
+  </div>
+
+  <!-- TAB: ADD QUESTION -->
+  <div class="admin-section" id="tab-addq">
+    <div style="font-size:13px;color:#6b7280;margin-bottom:10px">Thêm câu hỏi mới vào hệ thống. Câu sẽ được lưu lên Firebase và áp dụng ngay.</div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <select class="admin-input" id="aqChapter" style="margin-bottom:0">
+        <option value="">-- Chọn chương --</option>
+        <option value="Ô tô">Ô tô</option>
+      </select>
+      <div id="customChapterWrap" style="display:none">
+        <input class="admin-input" id="aqCustomChapter" type="text" placeholder="Tên chương/môn tùy chỉnh..." style="margin-bottom:0">
+      </div>
+      <textarea class="admin-input" id="aqQuestion" placeholder="Nội dung câu hỏi..." rows="3" style="resize:vertical;font-family:inherit"></textarea>
+      <input class="admin-input" id="aqOpt0" type="text" placeholder="Đáp án A" style="margin-bottom:0">
+      <input class="admin-input" id="aqOpt1" type="text" placeholder="Đáp án B" style="margin-bottom:0">
+      <input class="admin-input" id="aqOpt2" type="text" placeholder="Đáp án C" style="margin-bottom:0">
+      <input class="admin-input" id="aqOpt3" type="text" placeholder="Đáp án D" style="margin-bottom:0">
+      <select class="admin-input" id="aqCorrect" style="margin-bottom:0">
+        <option value="0">✅ Đáp án đúng: A</option>
+        <option value="1">✅ Đáp án đúng: B</option>
+        <option value="2">✅ Đáp án đúng: C</option>
+        <option value="3">✅ Đáp án đúng: D</option>
+      </select>
+      <button class="admin-btn primary" onclick="addNewQuestion()">➕ Thêm câu hỏi</button>
+    </div>
+    <div id="addqMsg" class="admin-msg" style="margin-top:8px"></div>
+    <div style="margin-top:14px;font-size:12px;color:#9ca3af;border-top:1px solid #f3f4f6;padding-top:10px">
+      <strong>Câu hỏi đã thêm trong phiên này:</strong>
+      <div id="addqList" style="margin-top:6px;display:flex;flex-direction:column;gap:6px;max-height:200px;overflow-y:auto"></div>
+    </div>
+  </div>
+
+  <!-- TAB: BULK IMPORT -->
+  <div class="admin-section" id="tab-bulkimport">
+    <div style="font-size:13px;color:#6b7280;margin-bottom:10px">
+      Dán nội dung câu hỏi vào khung dưới theo định dạng mẫu, hệ thống sẽ tự động tách câu, đáp án và xác định đáp án đúng (đáp án có dấu <strong>*</strong> ở đầu là đáp án đúng).
+    </div>
+    <div style="background:#f3f4f6;border-radius:8px;padding:10px 12px;font-size:12px;color:#374151;margin-bottom:10px;line-height:1.6">
+      <strong>Định dạng mẫu (mỗi câu cách nhau 1 dòng trống):</strong><br>
+      1. Nội dung câu hỏi ở đây?<br>
+      A. Đáp án A<br>
+      *B. Đáp án B (có dấu * = đáp án đúng)<br>
+      C. Đáp án C<br>
+      D. Đáp án D<br>
+      <br>
+      2. Câu hỏi tiếp theo...<br>
+      *A. Đáp án đúng<br>
+      B. ...<br>
+      C. ...<br>
+      D. ...
+    </div>
+    <input class="admin-input" id="bulkChapter" type="text" placeholder="Tên môn/chương cho các câu này (vd: QLNNXD)" style="margin-bottom:8px">
+    <textarea class="admin-input" id="bulkText" placeholder="Dán nội dung câu hỏi vào đây..." rows="10" style="resize:vertical;font-family:monospace;font-size:12px"></textarea>
+    <div style="display:flex;gap:8px;margin-top:8px">
+      <button class="admin-btn secondary" onclick="previewBulkImport()" style="flex:1">👁 Xem trước</button>
+      <button class="admin-btn primary" onclick="confirmBulkImport()" style="flex:1">📥 Nhập tất cả</button>
+    </div>
+    <div id="bulkMsg" class="admin-msg" style="margin-top:8px"></div>
+    <div id="bulkPreview" style="margin-top:12px;max-height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:8px"></div>
+  </div>
+
+  <!-- TAB: ADD SUBJECT -->
+  <div class="admin-section" id="tab-addsubject">
+    <div style="font-size:13px;color:#6b7280;margin-bottom:10px">Thêm môn học / chủ đề mới. Tên môn sẽ xuất hiện trong bộ lọc chương.</div>
+    <input class="admin-input" id="subjectName" type="text" placeholder="Tên môn hoặc chương (vd: Chương 4, Môn Địa kỹ thuật...)">
+    <textarea class="admin-input" id="subjectDesc" placeholder="Mô tả ngắn (tuỳ chọn)..." rows="2" style="resize:vertical;font-family:inherit"></textarea>
+    <button class="admin-btn primary" onclick="addNewSubject()">📚 Tạo môn/chương mới</button>
+    <div id="subjectMsg" class="admin-msg" style="margin-top:8px"></div>
+    <div style="margin-top:14px;font-size:12px;color:#9ca3af;border-top:1px solid #f3f4f6;padding-top:10px">
+      <strong>Danh sách môn/chương hiện có:</strong>
+      <div id="subjectList" style="margin-top:6px;display:flex;flex-direction:column;gap:6px;max-height:240px;overflow-y:auto"></div>
+    </div>
   </div>
 
   <!-- TAB: PASSWORD -->
@@ -781,6 +873,10 @@ function startHeartbeat(){
 window.onLoginSuccess = function(){
   registerDevice().then(startHeartbeat);
   applyCustomAnswers();
+  loadExtraQuestions().then(() => {
+    // Re-render sau khi có câu hỏi từ Firebase
+    if(typeof render === 'function') render();
+  });
 };
 
 // ── Admin UI ─────────────────────────────────────────
@@ -797,11 +893,14 @@ window.closeAdmin = function(){
 };
 
 window.switchTab = function(t){
+  const tabNames = ['devices','answers','addq','bulkimport','addsubject','password'];
   document.querySelectorAll('.admin-tab').forEach((b,i) =>
-    b.classList.toggle('active', ['devices','answers','password'][i] === t));
+    b.classList.toggle('active', tabNames[i] === t));
   document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
   document.getElementById('tab-' + t).classList.add('active');
   if(t === 'answers') initAnswerEditor();
+  if(t === 'addq') initAddQuestion();
+  if(t === 'addsubject') initSubjectList();
 };
 
 // Lắng nghe realtime — tự cập nhật khi có thay đổi
@@ -1035,7 +1134,300 @@ function showAnsMsg(msg, ok){
   setTimeout(() => { el.className = 'admin-msg'; }, 3000);
 }
 
-// Backup đáp án gốc khi khởi động
+// ── Bulk Import (parse pasted text into questions) ──
+function parseBulkQuestions(text){
+  const blocks = text.split(/\n\s*\n/).map(b => b.trim()).filter(Boolean);
+  const results = [];
+  const errors = [];
+  blocks.forEach((block, bi) => {
+    const lines = block.split('\n').map(l => l.trim()).filter(Boolean);
+    if(lines.length < 5){ errors.push(`Khối ${bi+1}: thiếu dòng (cần câu hỏi + 4 đáp án)`); return; }
+    // Dòng đầu là câu hỏi: bỏ số thứ tự "12. " hoặc "12) " ở đầu nếu có
+    let qLine = lines[0].replace(/^\d+[\.\)]\s*/, '').trim();
+    const optLines = lines.slice(1, 5);
+    const opts = [];
+    let ans = -1;
+    optLines.forEach((ol, idx) => {
+      let isCorrect = false;
+      let clean = ol;
+      if(clean.startsWith('*')){ isCorrect = true; clean = clean.slice(1).trim(); }
+      // Bỏ tiền tố "A. " "B) " v.v.
+      clean = clean.replace(/^[A-Da-d][\.\)]\s*/, '').trim();
+      opts.push(clean);
+      if(isCorrect) ans = idx;
+    });
+    if(opts.length !== 4){ errors.push(`Khối ${bi+1}: không đủ 4 đáp án`); return; }
+    if(ans === -1){ errors.push(`Khối ${bi+1}: chưa đánh dấu đáp án đúng (thêm * trước đáp án đúng)`); return; }
+    if(!qLine){ errors.push(`Khối ${bi+1}: thiếu nội dung câu hỏi`); return; }
+    results.push({ q: qLine, opts, ans });
+  });
+  return { results, errors };
+}
+
+window.previewBulkImport = function(){
+  const text = document.getElementById('bulkText').value || '';
+  const ch = (document.getElementById('bulkChapter').value || '').trim();
+  const { results, errors } = parseBulkQuestions(text);
+  const prevEl = document.getElementById('bulkPreview');
+  let html = '';
+  if(!ch){
+    showBulkMsg('❌ Vui lòng nhập tên môn/chương trước', false);
+  } else if(results.length === 0){
+    showBulkMsg('❌ Không phân tích được câu hỏi nào. Kiểm tra định dạng.', false);
+  } else {
+    showBulkMsg(`✅ Phân tích được ${results.length} câu hỏi${errors.length ? `, ${errors.length} lỗi` : ''}.`, errors.length === 0);
+  }
+  if(errors.length){
+    html += `<div style="background:#FEF3C7;border:1px solid #F59E0B;border-radius:8px;padding:10px;font-size:12px;color:#92400E">
+      <strong>⚠️ ${errors.length} khối bị lỗi:</strong><br>${errors.join('<br>')}
+    </div>`;
+  }
+  results.forEach((r, i) => {
+    html += `<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:10px 12px;font-size:12px">
+      <strong style="color:#111827">#${i+1} [${ch}]</strong> ${r.q}<br>
+      ${r.opts.map((o, idx) => `<span style="color:${idx===r.ans?'#059669;font-weight:600':'#6b7280'}">${['A','B','C','D'][idx]}. ${o}${idx===r.ans?' ✅':''}</span>`).join('<br>')}
+    </div>`;
+  });
+  prevEl.innerHTML = html;
+  window._bulkParsedResults = results;
+  window._bulkParsedChapter = ch;
+};
+
+window.confirmBulkImport = function(){
+  const results = window._bulkParsedResults;
+  const ch = window._bulkParsedChapter;
+  if(!results || results.length === 0){
+    showBulkMsg('❌ Hãy bấm "Xem trước" trước khi nhập.', false);
+    return;
+  }
+  if(!confirm(`Xác nhận nhập ${results.length} câu hỏi vào môn "${ch}"?`)) return;
+
+  const allIds = ALL_QUESTIONS.map(x => x.id);
+  let nextId = Math.max(...allIds, 0) + 1;
+  const updates = {};
+  results.forEach(r => {
+    const newQ = { id: nextId, ch, q: r.q, opts: r.opts, ans: r.ans };
+    ALL_QUESTIONS.push(newQ);
+    updates[`${APP_KEY}/extraQuestions/${nextId}`] = newQ;
+    nextId++;
+  });
+
+  const rootRef = ref(db);
+  update(rootRef, updates).then(() => {
+    showBulkMsg(`✅ Đã nhập thành công ${results.length} câu hỏi vào môn "${ch}"!`, true);
+    document.getElementById('bulkText').value = '';
+    document.getElementById('bulkPreview').innerHTML = '';
+    window._bulkParsedResults = null;
+    // Đảm bảo chương mới hiện trong CHAPTERS
+    if(typeof CHAPTERS !== 'undefined' && !CHAPTERS.includes(ch)){
+      CHAPTERS.push(ch);
+    }
+  }).catch(e => {
+    showBulkMsg('❌ Lỗi khi lưu lên Firebase: ' + e.message, false);
+  });
+};
+
+function showBulkMsg(msg, ok){
+  const el = document.getElementById('bulkMsg');
+  if(!el) return;
+  el.className = 'admin-msg ' + (ok ? 'ok' : 'err');
+  el.innerText = msg;
+}
+
+
+window.initAddQuestion = function(){
+  // Cập nhật dropdown chương với môn tùy chỉnh
+  const sel = document.getElementById('aqChapter');
+  if(!sel) return;
+  // Lấy danh sách chương từ Firebase
+  get(ref(db, `${APP_KEY}/subjects`)).then(snap => {
+    // Xóa options cũ (giữ lại 4 options gốc)
+    while(sel.options.length > 4) sel.remove(4);
+    if(snap.exists()){
+      Object.values(snap.val()).forEach(s => {
+        const o = document.createElement('option');
+        o.value = s.name; o.textContent = s.name;
+        sel.appendChild(o);
+      });
+    }
+    // Option tùy chỉnh
+    const custom = document.createElement('option');
+    custom.value = '__custom__'; custom.textContent = '✏️ Nhập tên khác...';
+    sel.appendChild(custom);
+  }).catch(()=>{});
+  sel.onchange = function(){
+    document.getElementById('customChapterWrap').style.display =
+      (this.value === '__custom__') ? 'block' : 'none';
+  };
+  renderAddedQuestions();
+};
+
+let _addedThisSession = [];
+
+window.addNewQuestion = function(){
+  const chSel = document.getElementById('aqChapter').value;
+  const ch = chSel === '__custom__'
+    ? (document.getElementById('aqCustomChapter').value || '').trim()
+    : chSel;
+  const q = (document.getElementById('aqQuestion').value || '').trim();
+  const opts = [
+    (document.getElementById('aqOpt0').value || '').trim(),
+    (document.getElementById('aqOpt1').value || '').trim(),
+    (document.getElementById('aqOpt2').value || '').trim(),
+    (document.getElementById('aqOpt3').value || '').trim()
+  ];
+  const ans = parseInt(document.getElementById('aqCorrect').value);
+  // Validate
+  if(!ch){ showAddqMsg('❌ Vui lòng chọn hoặc nhập tên chương/môn', false); return; }
+  if(!q){ showAddqMsg('❌ Vui lòng nhập nội dung câu hỏi', false); return; }
+  if(opts.some(o => !o)){ showAddqMsg('❌ Vui lòng nhập đủ 4 đáp án', false); return; }
+
+  // Sinh ID mới (max hiện tại + 1)
+  const allIds = ALL_QUESTIONS.map(x => x.id);
+  const newId = Math.max(...allIds, 0) + 1 + _addedThisSession.length;
+  const newQ = { id: newId, ch, q, opts, ans };
+
+  // Thêm vào ALL_QUESTIONS runtime
+  ALL_QUESTIONS.push(newQ);
+  _addedThisSession.push(newQ);
+
+  // Lưu Firebase
+  set(ref(db, `${APP_KEY}/extraQuestions/${newId}`), newQ)
+    .then(() => {
+      showAddqMsg(`✅ Đã thêm câu ${newId}: "${q.slice(0,40)}…"`, true);
+      // Reset form
+      document.getElementById('aqQuestion').value = '';
+      ['aqOpt0','aqOpt1','aqOpt2','aqOpt3'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('aqCorrect').value = '0';
+      renderAddedQuestions();
+    })
+    .catch(e => showAddqMsg('❌ Lỗi Firebase: ' + e.message, false));
+};
+
+function renderAddedQuestions(){
+  const el = document.getElementById('addqList');
+  if(!el) return;
+  if(_addedThisSession.length === 0){
+    el.innerHTML = '<div style="color:#9ca3af;font-size:12px;font-style:italic">Chưa thêm câu nào trong phiên này</div>';
+    return;
+  }
+  el.innerHTML = _addedThisSession.map(q =>
+    `<div style="background:#f0fdf7;border:1px solid #6ee7b7;border-radius:7px;padding:8px 10px;font-size:12px">
+      <strong style="color:#065f46">Câu ${q.id}</strong> [${q.ch}] — ${q.q.slice(0,60)}${q.q.length>60?'…':''}
+      <br><span style="color:#059669">✅ ${['A','B','C','D'][q.ans]}. ${q.opts[q.ans]}</span>
+    </div>`
+  ).join('');
+}
+
+function showAddqMsg(msg, ok){
+  const el = document.getElementById('addqMsg');
+  if(!el) return;
+  el.className = 'admin-msg ' + (ok ? 'ok' : 'err');
+  el.innerText = msg;
+  setTimeout(()=>{ el.className = 'admin-msg'; }, 3500);
+}
+
+// ── Subject Management ───────────────────────────────
+window.initSubjectList = async function(){
+  await renderSubjectList();
+};
+
+async function renderSubjectList(){
+  const el = document.getElementById('subjectList');
+  if(!el) return;
+  // Lấy chương tích hợp sẵn
+  const builtIn = [...new Set(ALL_QUESTIONS.map(q => q.ch))];
+  // Lấy từ Firebase
+  const snap = await get(ref(db, `${APP_KEY}/subjects`)).catch(()=>null);
+  const custom = snap && snap.exists() ? Object.values(snap.val()) : [];
+
+  const allSubjects = [
+    ...builtIn.map(n => ({ name: n, type: 'builtin' })),
+    ...custom.map(s => ({ ...s, type: 'custom' }))
+  ];
+
+  el.innerHTML = allSubjects.map(s => {
+    const badge = s.type === 'builtin'
+      ? '<span style="font-size:10px;background:#DBEAFE;color:#1E40AF;border-radius:20px;padding:2px 7px;font-weight:600">Có sẵn</span>'
+      : '<span style="font-size:10px;background:#DCFCE7;color:#166534;border-radius:20px;padding:2px 7px;font-weight:600">Đã thêm</span>';
+    const count = ALL_QUESTIONS.filter(q => q.ch === s.name).length;
+    const delBtn = s.type === 'custom'
+      ? `<button onclick="deleteSubject('${s.key}')" style="border:none;background:#FEE2E2;color:#991B1B;border-radius:5px;font-size:11px;padding:3px 8px;cursor:pointer;font-weight:600;float:right">🗑 Xoá</button>`
+      : '';
+    return `<div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:10px 12px;font-size:13px">
+      ${delBtn}
+      <strong style="color:#111827">${s.name}</strong> ${badge}
+      ${s.desc ? `<div style="color:#6b7280;font-size:11px;margin-top:3px">${s.desc}</div>` : ''}
+      <div style="color:#9ca3af;font-size:11px;margin-top:3px">${count} câu hỏi</div>
+    </div>`;
+  }).join('');
+}
+
+window.addNewSubject = async function(){
+  const name = (document.getElementById('subjectName').value || '').trim();
+  const desc = (document.getElementById('subjectDesc').value || '').trim();
+  if(!name){ showSubjectMsg('❌ Vui lòng nhập tên môn/chương', false); return; }
+  // Kiểm tra trùng
+  const existing = [...new Set(ALL_QUESTIONS.map(q => q.ch))];
+  if(existing.includes(name)){ showSubjectMsg('⚠️ Tên này đã tồn tại!', false); return; }
+
+  const key = 'subj_' + Date.now();
+  await set(ref(db, `${APP_KEY}/subjects/${key}`), { key, name, desc, createdAt: Date.now() })
+    .catch(e => { showSubjectMsg('❌ Lỗi: ' + e.message, false); return; });
+
+  document.getElementById('subjectName').value = '';
+  document.getElementById('subjectDesc').value = '';
+  showSubjectMsg(`✅ Đã tạo môn/chương: "${name}"`, true);
+
+  // Cập nhật dropdown ở tab câu hỏi nếu đang mở
+  const sel = document.getElementById('aqChapter');
+  if(sel){
+    const o = document.createElement('option');
+    o.value = name; o.textContent = name;
+    sel.insertBefore(o, sel.querySelector('[value="__custom__"]'));
+  }
+  // Cập nhật bộ lọc chương ngoài giao diện chính
+  if(typeof CHAPTERS !== 'undefined' && !CHAPTERS.includes(name)){
+    CHAPTERS.push(name);
+  }
+  renderSubjectList();
+};
+
+window.deleteSubject = async function(key){
+  if(!confirm('Xoá môn/chương này? Các câu hỏi đã gắn với nó vẫn còn.')) return;
+  await remove(ref(db, `${APP_KEY}/subjects/${key}`)).catch(()=>{});
+  showSubjectMsg('✅ Đã xoá môn/chương.', true);
+  renderSubjectList();
+};
+
+function showSubjectMsg(msg, ok){
+  const el = document.getElementById('subjectMsg');
+  if(!el) return;
+  el.className = 'admin-msg ' + (ok ? 'ok' : 'err');
+  el.innerText = msg;
+  setTimeout(()=>{ el.className = 'admin-msg'; }, 3500);
+}
+
+// ── Load extra questions from Firebase on startup ────
+async function loadExtraQuestions(){
+  try {
+    const snap = await get(ref(db, `${APP_KEY}/extraQuestions`));
+    if(snap.exists()){
+      const extras = Object.values(snap.val());
+      extras.forEach(q => {
+        if(!ALL_QUESTIONS.find(x => x.id === q.id)){
+          ALL_QUESTIONS.push(q);
+          // Cập nhật CHAPTERS nếu chương mới
+          if(typeof CHAPTERS !== 'undefined' && !CHAPTERS.includes(q.ch)){
+            CHAPTERS.push(q.ch);
+          }
+        }
+      });
+    }
+  } catch(e){}
+}
+
+
 const _originalAnswers = {};
 ALL_QUESTIONS.forEach(q => { _originalAnswers[q.id] = q.ans; });
 
@@ -1060,6 +1452,9 @@ window.addEventListener('load', () => {
     if(el) el.style.display = 'none';
     registerDevice().then(startHeartbeat);
     applyCustomAnswers();
+    loadExtraQuestions().then(() => {
+      if(typeof render === 'function') render();
+    });
   }
 });
 
